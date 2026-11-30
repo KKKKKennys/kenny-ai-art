@@ -1,13 +1,14 @@
 # 李铿 Kenny · 3D 美术与 Agent 工作流
 
-[打开作品集网站](https://kkkkkennys.github.io/kenny-ai-art/) · [作品集 PDF · 26 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-portfolio.pdf) · [个人简历 · 2 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-resume.pdf)
+[打开作品集网站](https://kkkkkennys.github.io/kenny-ai-art/) · [作品集 PDF · 27 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-portfolio.pdf) · [个人简历 · 2 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-resume.pdf)
 
 展示三维作品、开源 Skills 和 Agent 工作流设计。本人负责创作方向、需求拆解、效果判断与交付检查，各项目在页面内说明具体制作分工。
 
-## 六项作品
+## 七项作品
 
 | 作品 | 展示重点 |
 | --- | --- |
+| 春与秋其代序 | OriginCG Godot Game Jam 团队 5 小时开发，获最佳创意奖、Hyper3D优秀奖 |
 | NEREID 深海科研站 | 场景、室内、灯光、运镜与补帧复盘 |
 | AK-50 硬表面武器 | 结构拆装、瞄具细节与材质 |
 | 猴头｜纯手工雕刻 | 本人手工雕刻；成品图、无毛发正视白模与表情动画 |

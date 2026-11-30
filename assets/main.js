@@ -95,18 +95,24 @@
     requestAnimationFrame(step);
   }
   document.querySelectorAll('.compare').forEach((el) => {
-    let dragging = false;
+    let origin = null;
     const move = (ev) => {
       const r = el.getBoundingClientRect();
       setX(el, ((ev.clientX - r.left) / r.width) * 100);
     };
     el.addEventListener('pointerdown', (ev) => {
-      dragging = true; el._touched = true;
+      if (!ev.isPrimary || ev.button !== 0) return;
+      origin = {x: ev.clientX, y: ev.clientY};
+      el.dataset.dragged = 'false';
+      el._touched = true;
       el.setPointerCapture(ev.pointerId);
-      move(ev);
     });
-    el.addEventListener('pointermove', (ev) => { if (dragging) move(ev); });
-    const stop = () => { dragging = false; };
+    el.addEventListener('pointermove', (ev) => {
+      if (!origin || !ev.isPrimary) return;
+      if (Math.hypot(ev.clientX-origin.x, ev.clientY-origin.y) > 5) el.dataset.dragged = 'true';
+      if (el.dataset.dragged === 'true') move(ev);
+    });
+    const stop = () => { origin = null; };
     el.addEventListener('pointerup', stop);
     el.addEventListener('pointercancel', stop);
   });
@@ -119,6 +125,8 @@
       tabs.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b));
       bot.removeAttribute('srcset');
       bot.src = b.dataset.src;
+      bot.alt = b.textContent.trim();
+      bot.setAttribute('aria-label', '放大查看' + bot.alt);
       lab.textContent = b.dataset.label;
     }));
   });

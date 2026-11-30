@@ -5,9 +5,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>李铿 Kenny · LightAI 技术美术作品集</title>
-<meta name="description" content="李铿 Kenny，2027 届技术美术（LightAI）实习方向。六个三维制作项目（含猴头纯手工雕刻）、40 个独立场景技能、2 项其他专项 Skills 与 50 张运镜卡。">
+<meta name="description" content="李铿 Kenny，2027 届技术美术（LightAI）实习方向。OriginCG Game Jam 双奖作品《春与秋其代序》、六个三维制作项目、40 个独立场景技能、2 项其他专项 Skills 与 50 张运镜卡。">
 <meta name="theme-color" content="#05080f">
 <link rel="preload" href="assets/fonts/unbounded-sub.woff2" as="font" type="font/woff2" crossorigin>
+
+
 <link rel="preload" as="image" href="assets/img/hero-1600.webp" fetchpriority="high" media="(max-width: 899px)"
   imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="100vw">
 <link rel="preload" as="image" href="assets/img/hero-1600.webp" fetchpriority="high" media="(min-width: 900px)"
@@ -26,7 +28,10 @@
 
 
 <link rel="stylesheet" href="assets/role20.css?v=20261109-role20">
+<link rel="stylesheet" href="assets/gamejam.css?v=20261130-order">
 <meta name="author" content="Kenny / 李铿">
+<link rel="stylesheet" href="assets/image-viewer.css?v=1">
+<script defer src="assets/image-viewer.js?v=1"></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"><i></i></div>
@@ -35,34 +40,36 @@
   <div class="project-progress">
     <button class="project-toggle" id="project-toggle" type="button" aria-expanded="false" aria-controls="project-menu" aria-label="打开项目导航">
       <svg class="project-ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="ring-track" cx="18" cy="18" r="14"/><circle class="ring-value" cx="18" cy="18" r="14" pathLength="100"/></svg>
-      <span class="project-current"><span class="project-count">6 个项目</span><span class="project-label">作品导览</span></span>
+      <span class="project-current"><span class="project-count">7 个项目</span><span class="project-label">作品导览</span></span>
       <svg class="project-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
     </button>
     <div class="project-menu" id="project-menu" hidden data-native-scroll>
       <div class="project-menu-heading"><span>SELECTED WORK</span><span>2026</span></div>
-      <nav aria-label="快速跳转项目"><a data-project-jump href="#nereid"><b>01</b><span>深海科研站<small>场景 · 外观与室内</small></span><i>↗</i></a>
-<a data-project-jump href="#ak50"><b>02</b><span>AK-50<small>硬表面 · 拆装动画</small></span><i>↗</i></a>
-<a data-project-jump href="#monkey"><b>03</b><span>猴头雕刻<small>纯手工 · 正视白模</small></span><i>↗</i></a>
-<a data-project-jump href="#sprite"><b>04</b><span>聚光灯精灵<small>原创 IP · 角色动画</small></span><i>↗</i></a>
-<a data-project-jump href="#studio"><b>05</b><span>幻想风工作室<small>场景 · 私单</small></span><i>↗</i></a>
-<a data-project-jump href="#office"><b>06</b><span>夜间办公室<small>场景 · 夜景灯光</small></span><i>↗</i></a></nav>
+      <nav aria-label="快速跳转项目"><a data-project-jump href="#gamejam"><b>01</b><span>春与秋其代序<small>Game Jam · 团队 5 小时开发</small></span><i>↗</i></a>
+<a data-project-jump href="#nereid"><b>02</b><span>深海科研站<small>场景 · 外观与室内</small></span><i>↗</i></a>
+<a data-project-jump href="#ak50"><b>03</b><span>AK-50<small>硬表面 · 拆装动画</small></span><i>↗</i></a>
+<a data-project-jump href="#monkey"><b>04</b><span>猴头雕刻<small>纯手工 · 正视白模</small></span><i>↗</i></a>
+<a data-project-jump href="#sprite"><b>05</b><span>聚光灯精灵<small>原创 IP · 角色动画</small></span><i>↗</i></a>
+<a data-project-jump href="#studio"><b>06</b><span>幻想风工作室<small>场景 · 私单</small></span><i>↗</i></a>
+<a data-project-jump href="#office"><b>07</b><span>夜间办公室<small>场景 · 夜景灯光</small></span><i>↗</i></a></nav>
       <nav class="menu-extra" aria-label="工作流与个人简历"><a class="menu-entry menu-skills" href="#skills"><b>AI</b><span>Agent 工作流与 Skills<small>开源精神，降本增效</small></span><i>↗</i></a><a class="menu-entry" href="#resources"><b>PDF</b><span>个人简历<small>两页简历 · 下载与打印</small></span><i>↗</i></a></nav>
     </div>
   </div>
-  <nav><a class="glass nav-work-link" href="#nereid" data-project-jump>作品</a><a class="glass nav-skills" href="#skills">Agent 工作流 / Skills</a><a class="glass" href="#contact">联系</a></nav>
+  <nav><a class="glass nav-work-link" href="#gamejam" data-project-jump>作品</a><a class="glass nav-skills" href="#skills">Agent 工作流 / Skills</a><a class="glass" href="#contact">联系</a></nav>
 </header>
 
 <aside class="project-rail" aria-label="项目目录">
-  <a href="#nereid" data-project-jump class="rail-heading"><span>SELECTED</span><span>WORK / 2026</span></a>
-  <nav class="rail-list" aria-label="六个作品">
+  <a href="#gamejam" data-project-jump class="rail-heading"><span>SELECTED</span><span>WORK / 2026</span></a>
+  <nav class="rail-list" aria-label="七个作品">
     <div class="rail-track" aria-hidden="true"><i></i></div>
     <span class="rail-marker" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 20.5 21 12 17.5 3.5 21z"/></svg></span>
-    <a data-project-jump data-label="深海科研站" href="#nereid"><b>01</b><span>深海科研站</span></a>
-<a data-project-jump data-label="AK-50" href="#ak50"><b>02</b><span>AK-50</span></a>
-<a data-project-jump data-label="猴头雕刻" href="#monkey"><b>03</b><span>猴头雕刻</span></a>
-<a data-project-jump data-label="聚光灯精灵" href="#sprite"><b>04</b><span>聚光灯精灵</span></a>
-<a data-project-jump data-label="幻想风工作室" href="#studio"><b>05</b><span>幻想风工作室</span></a>
-<a data-project-jump data-label="夜间办公室" href="#office"><b>06</b><span>夜间办公室</span></a></nav>
+    <a data-project-jump data-label="春与秋其代序" href="#gamejam"><b>01</b><span>春与秋其代序</span></a>
+<a data-project-jump data-label="深海科研站" href="#nereid"><b>02</b><span>深海科研站</span></a>
+<a data-project-jump data-label="AK-50" href="#ak50"><b>03</b><span>AK-50</span></a>
+<a data-project-jump data-label="猴头雕刻" href="#monkey"><b>04</b><span>猴头雕刻</span></a>
+<a data-project-jump data-label="聚光灯精灵" href="#sprite"><b>05</b><span>聚光灯精灵</span></a>
+<a data-project-jump data-label="幻想风工作室" href="#studio"><b>06</b><span>幻想风工作室</span></a>
+<a data-project-jump data-label="夜间办公室" href="#office"><b>07</b><span>夜间办公室</span></a></nav>
   <a class="rail-skills" href="#skills"><span>↗</span> Agent Skills</a>
   <a class="rail-resources" href="#resources"><span>↓</span> 作品资料</a>
 </aside>
@@ -86,33 +93,37 @@
   </div>
 </section>
 
-<!-- 开场后的简洁能力概览，沿用本站玻璃表面与蓝色强调。 -->
-<section class="fit-brief wrap" id="fit" aria-labelledby="fit-title">
-  <div class="fit-panel glass reveal">
-    <div class="fit-panel-top"><p class="eyebrow">Creative practice / 2027</p><span>ART × WORKFLOW</span></div>
-    <div class="fit-panel-body">
-      <div class="fit-intro">
-        <h2 id="fit-title">3D 美术<span>× Agent 工作流</span></h2>
-        <p class="fit-statement">从场景、材质与动画制作出发，<br>将制作经验整理成可复用的 Agent Skills。</p>
-        <p class="fit-education"><b>2027 届 · 深圳职业技术大学</b><span>数字媒体与艺术设计</span></p>
-      </div>
-      <div class="fit-pillars">
-        <div class="fit-pillar"><span class="fit-pillar-index">01 / ART</span><h3>三维制作</h3><p>手工雕刻 · 场景 · 硬表面<br>PBR · 灯光 · 绑定与动画</p><span class="fit-pillar-tail">Blender 为核心的制作实践</span></div>
-        <div class="fit-pillar"><span class="fit-pillar-index">02 / SKILLS</span><h3>经验复用</h3><p>场景技能 · 资产整理<br>三维展示镜头卡</p><span class="fit-pillar-tail"><b>40</b> 个场景 Skill <i>／</i> <b>2</b> 项其他专项 Skills<br><b>50</b> 张镜头卡</span></div>
-      </div>
+<article id="gamejam" class="project jam" aria-labelledby="jam-title">
+  <div class="wrap">
+    <div class="jam-lead">
+      <header>
+        <h2 id="jam-title" class="jam-case-title"><span>2026 源创 OriginCG 国际创意大赛</span><strong lang="en">Godot Game Jam</strong></h2>
+        <p class="jam-game-name">《春与秋其代序》</p>
+        <p class="jam-time">团队 5 小时限时开发</p>
+        <ul class="jam-awards" aria-label="赛事奖项"><li>最佳创意奖</li><li>Hyper3D优秀奖</li></ul>
+        <p class="jam-intro">开赛主题是「一线之隔，两个世界」。我们把这条线做成了箭的轨迹。玩家用阿鹿的春秋弓切换季节，在原本无路的地方开出一条路。</p>
+        <p class="jam-event">2026 年 11 月 29 日 · 深圳</p>
+      </header>
+      <figure class="jam-film">
+        <video controls playsinline preload="metadata" poster="assets/img/jam-bow.webp" aria-label="春与秋其代序游戏实机演示"><source src="assets/video/gamejam-seasons-quiet.mp4?v=1" type="video/mp4"></video>
+        <figcaption>实机演示 · 从族长授弓到春秋换季</figcaption>
+      </figure>
     </div>
-    <div class="fit-toolbox">
-      <div class="fit-tools"><span>使用过的生成工具</span><ul aria-label="使用过的生成工具"><li>Stable Diffusion</li><li>GPT-Image2.6</li><li>ComfyUI</li><li>Tripo3D</li></ul></div>
-      <p class="fit-agent">Claude / Codex <span>·</span> MCP <span>·</span> Blender</p>
-    </div>
+    <section class="jam-gameplay" aria-labelledby="jam-gameplay-title">
+      <h3 id="jam-gameplay-title">一箭改变地形</h3>
+      <div class="jam-stills">
+        <figure><img loading="lazy" decoding="async" src="assets/img/jam-arrow.webp" width="960" height="540" alt="阿鹿在春溪放箭，一条橘红色的箭迹穿过绿色草地"><figcaption><b>春溪放箭</b>箭路两侧从春入秋。</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="assets/img/jam-river.webp" width="960" height="540" alt="春溪水位退去，阿鹿走入河床"><figcaption><b>退水通行</b>对准河面放箭，沿露出的河床过河。</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="assets/img/jam-ferry.webp" width="960" height="540" alt="第二关进入秋季，橙色落叶铺出跨越峡谷的渡道"><figcaption><b>落叶成桥</b>击中石碑后，落叶连成渡道。</figcaption></figure>
+      </div>
+    </section>
+    <section class="jam-credit" aria-labelledby="jam-credit-title">
+      <h3 id="jam-credit-title">我的分工</h3>
+      <div><p>对接组员用 Rodin 制作的角色与场景模型，运用个人的 Claude Code 与 Codex Agent 工作流，在 Godot 中实现换季玩法、整合关卡并试玩调试。</p>
+      <p>我用草色与落叶区分春秋，把石径停在河岸和断崖前，让玩家观察路在哪里中断，再决定向哪里放箭。</p></div>
+    </section>
   </div>
-</section>
-
-
-
-
-
-
+</article>
 
 <section class="workflow-feature wrap" id="ai-workflow" aria-labelledby="ai-workflow-title">
   <div class="wf-heading"><div><p class="eyebrow">Human-led · Agent Workflow</p><h2 id="ai-workflow-title">我定方向，Agent 协作制作。</h2></div><span class="wf-status">程序已实现 · 局部验证</span></div>
@@ -148,7 +159,7 @@
 <article class="project" id="nereid">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">01</div><div class="title"><h2>NEREID<br>DEEP-SEA RESEARCH STATION</h2><p>NEREID 深海科研站 · 个人项目 · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">02</div><div class="title"><h2>NEREID<br>DEEP-SEA RESEARCH STATION</h2><p>NEREID 深海科研站 · 个人项目 · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#05080f" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/nereid-v56-poster.webp" data-src="assets/video/nereid-v56" aria-label="NEREID 深海科研站 V56 展示短片" controls preload="metadata"><source src="assets/video/nereid-v56-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/nereid-v56-1080.mp4" type="video/mp4"></video>
 
@@ -229,7 +240,7 @@
 <article class="project" id="ak50">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">02</div><div class="title"><h2>AK-50<br>HARD-SURFACE WEAPON</h2><p>AK-50 硬表面武器展示 · 个人项目 · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">03</div><div class="title"><h2>AK-50<br>HARD-SURFACE WEAPON</h2><p>AK-50 硬表面武器展示 · 个人项目 · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#0b1018 url(data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYAA4APu1yrU+pp6QiMAgBMB2JZQC7AB6WS1Arzoye8sAA/vK0uF0X0acBUQJ4s3vMXQQ4Hc6HR42AFU1Thddq6yFEzQyTOzq2k636bG8NDz3ewT9Xr6zGSHwAAA==) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/ak50-poster.webp" data-src="assets/video/ak50" aria-label="AK-50 拆装动画" controls muted preload="metadata"><source src="assets/video/ak50-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/ak50-1080.mp4" type="video/mp4"></video>
 
@@ -304,7 +315,7 @@
   </section>
 </article>
 <article class="project" id="monkey">
-      <header class="project-heading"><div class="num">03</div><div class="title"><h2>MONKEY<br>SCULPTURE</h2><p>猴头｜纯手工雕刻 · 个人作品 · 2026.09</p></div></header>
+      <header class="project-heading"><div class="num">04</div><div class="title"><h2>MONKEY<br>SCULPTURE</h2><p>猴头｜纯手工雕刻 · 个人作品 · 2026.09</p></div></header>
       <section class="block wrap monkey-showcase"><p class="eyebrow">FINAL LOOK · 成品展示</p>
       <figure class="monkey-hero reveal"><a href="assets/img/monkey-final-hero-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-hero-1600.webp" srcset="assets/img/monkey-final-hero-800.webp 800w, assets/img/monkey-final-hero-1600.webp 1600w, assets/img/monkey-final-hero-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头手工雕刻成品，完整材质与毛发效果" loading="lazy" decoding="async"></a><figcaption>完整成品 · 皮肤、五官与毛发</figcaption></figure>
       <div class="monkey-finals"><figure class="reveal"><a href="assets/img/monkey-final-front-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-front-1600.webp" srcset="assets/img/monkey-final-front-800.webp 800w, assets/img/monkey-final-front-1600.webp 1600w, assets/img/monkey-final-front-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头成品正面，完整头部与胡须" loading="lazy" decoding="async"></a><figcaption>正面 · 五官与整体比例</figcaption></figure><figure class="reveal"><a href="assets/img/monkey-final-side-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-side-1600.webp" srcset="assets/img/monkey-final-side-800.webp 800w, assets/img/monkey-final-side-1600.webp 1600w, assets/img/monkey-final-side-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头成品侧面，头部轮廓与毛发走向" loading="lazy" decoding="async"></a><figcaption>侧面 · 轮廓与毛发走向</figcaption></figure></div>
@@ -323,7 +334,7 @@
 <article class="project" id="sprite">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">04</div><div class="title"><h2>SPOTLIGHT<br>SPRITE</h2><p>聚光灯精灵 · 原创吉祥物 IP · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">05</div><div class="title"><h2>SPOTLIGHT<br>SPRITE</h2><p>聚光灯精灵 · 原创吉祥物 IP · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#0b1018 url(data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JaQAAetChog8AAP7wt0i2AmHU79MbDxngLzeMAAA=) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/sprite-poster.webp" data-src="assets/video/sprite" aria-label="聚光灯精灵展示短片" controls preload="metadata"><source src="assets/video/sprite-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/sprite-1080.mp4" type="video/mp4"></video>
 
@@ -392,7 +403,7 @@
 <article class="project" id="studio">
   <section class="opener scene">
     <div class="stage">
-<header class="project-heading"><div class="num">05</div><div class="title"><h2>FANTASY<br>CHARACTER STUDIO</h2><p>幻想风角色设计工作室 · 私单（个人接单）· 2026.10</p></div></header>
+<header class="project-heading"><div class="num">06</div><div class="title"><h2>FANTASY<br>CHARACTER STUDIO</h2><p>幻想风角色设计工作室 · 私单（个人接单）· 2026.10</p></div></header>
       <div class="frame"><img width="1600" height="900" src="assets/img/studio-01-1600.webp"
         srcset="assets/img/studio-01-800.webp 800w, assets/img/studio-01-1600.webp 1600w, assets/img/studio-01-2400.webp 2400w"
         sizes="100vw" alt="幻想风角色设计工作室" loading="lazy" style="background:#0b1018 url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdABbQ+32ee24rKGc24ADs/uoQY+jjXCD/iUmsQLOUDbx9NpGk0zRVLof5NxelOn12MHivIQVLX8C3ejXAX1BvMPI/8quOstVvd2Cg7M8XQU1DBCIsJm6Y43Ol2VX2hoeL/dFns95i32YZyj2/c51xSV8n1AwAENlQjE+AAA==) center/cover no-repeat;object-position:58% 50%"></div>
@@ -453,7 +464,7 @@
 <article class="project" id="office">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">06</div><div class="title"><h2>NIGHT<br>OFFICE</h2><p>夜间室内办公室 · 个人项目 · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">07</div><div class="title"><h2>NIGHT<br>OFFICE</h2><p>夜间室内办公室 · 个人项目 · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#0b1018 url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAwCdASoYAA4APu1iqk2ppaQiMAgBMB2JaQAAetETwKyBgAD+8Fw4frMV7ZDBqWKmmz+G14uerycKrvDATkVhS0unbLxEyjHJI8+B7Q03m4UBTQtZJyAAAAA=) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/office-poster.webp" data-src="assets/video/office" aria-label="夜间办公室运镜动画" controls muted preload="metadata"><source src="assets/video/office-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/office-1080.mp4" type="video/mp4"></video>
 
@@ -488,7 +499,7 @@
       <dl class="facts">
         <dt>EDUCATION</dt><dd>深圳职业技术大学 · 数字媒体与艺术设计 · 2027 届</dd>
         <dt>SERVICE</dt><dd>2022–2024 中国人民解放军 义务兵／副班长，“四有”优秀士兵</dd>
-        <dt>HONORS</dt><dd>国家二等奖学金 · 大广赛广告设计类省级三等奖 · Autodesk Certified User：3ds Max</dd>
+        <dt>HONORS</dt><dd>OriginCG Game Jam 最佳创意奖、Hyper3D优秀奖<br>国家二等奖学金 · 大广赛广告设计类省级三等奖 · Autodesk Certified User：3ds Max</dd>
         <dt>FREELANCE</dt><dd>2026.03 起个人接单，3D 场景建模交付</dd>
       </dl>
     </div>
@@ -502,6 +513,27 @@
     <div class="glass tile reveal"><b>04</b><h3>画面评估与问题定位</h3><p>结合白模、线框、材质、灯光和关键帧对照，判断结构、穿插、构图与氛围问题，把修改意见落到具体画面和参数。</p></div>
     <div class="glass tile reveal" style="--d:.06s"><b>05</b><h3>生成工具与流程探索</h3><p>使用过 Stable Diffusion、GPT-Image2.6、ComfyUI、Tripo3D；结合三维制作经验评估生成结果，探索与后续制作的衔接。</p></div>
     <div class="glass tile reveal" style="--d:.12s"><b>06</b><h3>验证记录与可编辑交付</h3><p>整理修改范围、版本差异和验收记录，核对素材路径、输出规格与视频帧序，保留可编辑工程，支持后续修订和复用。</p></div>
+  </div>
+</section>
+
+<section class="fit-brief wrap" id="fit" aria-labelledby="fit-title">
+  <div class="fit-panel glass reveal">
+    <div class="fit-panel-top"><p class="eyebrow">Creative practice / 2027</p><span>ART × WORKFLOW</span></div>
+    <div class="fit-panel-body">
+      <div class="fit-intro">
+        <h2 id="fit-title">3D 美术<span>× Agent 工作流</span></h2>
+        <p class="fit-statement">从场景、材质与动画制作出发，<br>将制作经验整理成可复用的 Agent Skills。</p>
+        <p class="fit-education"><b>2027 届 · 深圳职业技术大学</b><span>数字媒体与艺术设计</span></p>
+      </div>
+      <div class="fit-pillars">
+        <div class="fit-pillar"><span class="fit-pillar-index">01 / ART</span><h3>三维制作</h3><p>手工雕刻 · 场景 · 硬表面<br>PBR · 灯光 · 绑定与动画</p><span class="fit-pillar-tail">Blender 为核心的制作实践</span></div>
+        <div class="fit-pillar"><span class="fit-pillar-index">02 / SKILLS</span><h3>经验复用</h3><p>场景技能 · 资产整理<br>三维展示镜头卡</p><span class="fit-pillar-tail"><b>40</b> 个场景 Skill <i>／</i> <b>2</b> 项其他专项 Skills<br><b>50</b> 张镜头卡</span></div>
+      </div>
+    </div>
+    <div class="fit-toolbox">
+      <div class="fit-tools"><span>使用过的生成工具</span><ul aria-label="使用过的生成工具"><li>Stable Diffusion</li><li>GPT-Image2.6</li><li>ComfyUI</li><li>Tripo3D</li></ul></div>
+      <p class="fit-agent">Claude / Codex <span>·</span> MCP <span>·</span> Blender</p>
+    </div>
   </div>
 </section>
 
@@ -580,8 +612,8 @@
       <p class="resource-intro">作品集与个人简历，可下载保存或打印。</p>
       <div class="resource-panel" id="resource-files" role="group" aria-label="完整项目与个人简历">
         <div class="resource-panel-inner">
-          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261109-role20" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>26 页 · 六项作品与制作流程</small></span><i aria-hidden="true">↓</i></a>
-          <a class="resource-download" href="assets/files/likeng-lightai-resume.pdf?v=20261109-role22-resume" download="李铿_个人简历.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>个人简历</b><small>两页简历 · PDF · 可打印</small></span><i aria-hidden="true">↓</i></a>
+          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261130-remove-p5" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>27 页 · 获奖游戏与六项三维作品</small></span><i aria-hidden="true">↓</i></a>
+          <a class="resource-download" href="assets/files/likeng-lightai-resume.pdf?v=20261130-gamejam" download="李铿_个人简历.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>个人简历</b><small>两页简历 · PDF · 可打印</small></span><i aria-hidden="true">↓</i></a>
         </div>
       </div>
       <p class="resource-hint">作品可在本站浏览，PDF 便于保存、打印与转阅。</p>
@@ -604,14 +636,14 @@
       <p class="contact-note">点击邮箱发送邮件，或扫码添加微信。</p>
     </div>
   </div>
-  <p class="credits">幻想风角色工作室中的角色头模为网络资源，品牌标识归客户所有　｜　部分项目运用 AI 工具辅助建模与流程</p>
+  <p class="credits">Whale model by Allie2k (Sketchfab), CC BY<br>幻想风角色工作室中的角色头模为网络资源，品牌标识归客户所有　｜　部分项目运用 AI 工具辅助建模与流程</p>
 </section>
 
 </main>
 <footer><span>李铿 KENNY — LIGHTAI PORTFOLIO 2026</span><div class="footer-actions"><a class="back-to-top" href="#top">回到顶部 ↑</a></div></footer>
 
 <script defer src="assets/scroll.js?v=20261109-kenny-native-1"></script>
-<script defer src="assets/main.js?v=20261109-kenny-native-1"></script>
+<script defer src="assets/main.js?v=20261130-images"></script>
 <script defer src="assets/navigation.js?v=20261109-kenny-native-1"></script>
 <script defer src="assets/lightai.js?v=20261109-role18"></script>
 <script defer src="assets/skill-pages.js?v=20261107-skills-v2"></script>
