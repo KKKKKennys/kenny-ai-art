@@ -1,0 +1,26 @@
+/* Copyright (c) 2026 Kenny / 李铿. SPDX-License-Identifier: MIT. */
+/* NEREID 前期参考：本地 ComfyUI 参考图，以及 NEREID 实际用的参考图与 Blender 成品（与 PDF 第 6 页一致） */
+#nereid-ref>.project-heading{padding:80px var(--pad) 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+#nereid-ref>.project-heading .num{font-family:Unbounded,sans-serif;font-size:clamp(62px,8vw,100px);font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px var(--ink2)}
+#nereid-ref>.project-heading h2{font-family:Unbounded,sans-serif;font-size:clamp(26px,3vw,40px);font-weight:800;line-height:1.15;margin:0}
+#nereid-ref>.project-heading p{font-size:14px;color:var(--ink2);line-height:1.7;margin:15px 0 0}
+.nref{padding-top:24px;gap:0}
+.nref-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:16px}
+.nref-head h3{margin:6px 0 0}
+.nref-head .nref-note{font-size:13px;color:var(--ink3)}
+.nref-head.second{margin-top:56px}
+.nref-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nref-pairs{grid-template-columns:1fr 1fr;gap:28px}
+.nref-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.nref-grid figure{margin:0;min-width:0}
+.nref-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#0b1018}
+.nref-grid figcaption{font-size:13px;color:var(--ink2);margin-top:8px}
+@media(max-width:899px){
+  #nereid-ref>.project-heading{padding-top:64px;grid-template-columns:1fr;gap:20px}
+  #nereid-ref>.project-heading h2{font-size:clamp(24px,4.5vw,36px)}
+  .nref-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .nref-pairs{grid-template-columns:1fr;gap:22px}
+  .nref-pair{gap:10px}
+  .nref-head.second{margin-top:40px}
+  .nref-grid figcaption{font-size:12px}
+}

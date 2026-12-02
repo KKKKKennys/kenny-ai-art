@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>李铿 Kenny · LightAI 技术美术作品集</title>
-<meta name="description" content="李铿 Kenny，2027 届技术美术（LightAI）实习方向。OriginCG Game Jam 双奖作品《春与秋其代序》、六个三维制作项目、40 个独立场景技能、2 项其他专项 Skills 与 50 张运镜卡。">
+<meta name="description" content="李铿 Kenny，2027 届技术美术（LightAI）实习方向。Godot Game Jam 双奖作品《春与秋其代序》、Agent Skills、ComfyUI 前期参考与五个三维作品。">
 <meta name="theme-color" content="#05080f">
 <link rel="preload" href="assets/fonts/unbounded-sub.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -19,7 +19,6 @@
 <link rel="stylesheet" href="assets/lightai.css?v=20261107-role10">
 <link rel="stylesheet" href="assets/skill-entry.css?v=20261107-skills-v2">
 <link rel="stylesheet" href="assets/scene-craft.css?v=20261109-catalog">
-<link rel="stylesheet" href="assets/workflow-map.css?v=20261107-role11">
 
 
 <link rel="stylesheet" href="assets/role16.css?v=20261109-role18">
@@ -29,6 +28,7 @@
 
 <link rel="stylesheet" href="assets/role20.css?v=20261109-role20">
 <link rel="stylesheet" href="assets/gamejam.css?v=20261130-order">
+<link rel="stylesheet" href="assets/nereid-ref.css?v=20261203">
 <meta name="author" content="Kenny / 李铿">
 <link rel="stylesheet" href="assets/image-viewer.css?v=1">
 <script defer src="assets/image-viewer.js?v=1"></script>
@@ -40,38 +40,39 @@
   <div class="project-progress">
     <button class="project-toggle" id="project-toggle" type="button" aria-expanded="false" aria-controls="project-menu" aria-label="打开项目导航">
       <svg class="project-ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="ring-track" cx="18" cy="18" r="14"/><circle class="ring-value" cx="18" cy="18" r="14" pathLength="100"/></svg>
-      <span class="project-current"><span class="project-count">7 个项目</span><span class="project-label">作品导览</span></span>
+      <span class="project-current"><span class="project-count">8 个项目</span><span class="project-label">作品导览</span></span>
       <svg class="project-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
     </button>
     <div class="project-menu" id="project-menu" hidden data-native-scroll>
       <div class="project-menu-heading"><span>SELECTED WORK</span><span>2026</span></div>
       <nav aria-label="快速跳转项目"><a data-project-jump href="#gamejam"><b>01</b><span>春与秋其代序<small>Game Jam · 团队 5 小时开发</small></span><i>↗</i></a>
-<a data-project-jump href="#nereid"><b>02</b><span>深海科研站<small>场景 · 外观与室内</small></span><i>↗</i></a>
-<a data-project-jump href="#ak50"><b>03</b><span>AK-50<small>硬表面 · 拆装动画</small></span><i>↗</i></a>
-<a data-project-jump href="#monkey"><b>04</b><span>猴头雕刻<small>纯手工 · 正视白模</small></span><i>↗</i></a>
-<a data-project-jump href="#sprite"><b>05</b><span>聚光灯精灵<small>原创 IP · 角色动画</small></span><i>↗</i></a>
-<a data-project-jump href="#studio"><b>06</b><span>幻想风工作室<small>场景 · 私单</small></span><i>↗</i></a>
-<a data-project-jump href="#office"><b>07</b><span>夜间办公室<small>场景 · 夜景灯光</small></span><i>↗</i></a></nav>
-      <nav class="menu-extra" aria-label="工作流与个人简历"><a class="menu-entry menu-skills" href="#skills"><b>AI</b><span>Agent 工作流与 Skills<small>开源精神，降本增效</small></span><i>↗</i></a><a class="menu-entry" href="#resources"><b>PDF</b><span>个人简历<small>两页简历 · 下载与打印</small></span><i>↗</i></a></nav>
+<a data-project-jump href="#skills"><b>02</b><span>Agent Skills<small>镜头库 · 资产整理 · 场景 Skill</small></span><i>↗</i></a>
+<a data-project-jump href="#nereid-ref"><b>03</b><span>NEREID 前期参考<small>ComfyUI 参考图 · 参考到成品</small></span><i>↗</i></a>
+<a data-project-jump href="#nereid"><b>04</b><span>深海科研站<small>场景 · 外观与室内</small></span><i>↗</i></a>
+<a data-project-jump href="#ak50"><b>05</b><span>AK-50<small>硬表面 · 拆装动画</small></span><i>↗</i></a>
+<a data-project-jump href="#monkey"><b>06</b><span>猴头雕刻<small>纯手工 · 正视白模</small></span><i>↗</i></a>
+<a data-project-jump href="#sprite"><b>07</b><span>聚光灯精灵<small>原创 IP · 角色动画</small></span><i>↗</i></a>
+<a data-project-jump href="#studio"><b>08</b><span>幻想风工作室<small>场景 · 私单</small></span><i>↗</i></a></nav>
+      <nav class="menu-extra" aria-label="作品集与简历"><a class="menu-entry" href="#resources"><b>PDF</b><span>作品集与简历<small>PDF · 下载与打印</small></span><i>↗</i></a></nav>
     </div>
   </div>
-  <nav><a class="glass nav-work-link" href="#gamejam" data-project-jump>作品</a><a class="glass nav-skills" href="#skills">Agent 工作流 / Skills</a><a class="glass" href="#contact">联系</a></nav>
+  <nav><a class="glass nav-work-link" href="#gamejam" data-project-jump>作品</a><a class="glass nav-skills" href="#skills">Agent Skills</a><a class="glass" href="#contact">联系</a></nav>
 </header>
 
 <aside class="project-rail" aria-label="项目目录">
   <a href="#gamejam" data-project-jump class="rail-heading"><span>SELECTED</span><span>WORK / 2026</span></a>
-  <nav class="rail-list" aria-label="七个作品">
+  <nav class="rail-list" aria-label="作品目录">
     <div class="rail-track" aria-hidden="true"><i></i></div>
     <span class="rail-marker" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 20.5 21 12 17.5 3.5 21z"/></svg></span>
     <a data-project-jump data-label="春与秋其代序" href="#gamejam"><b>01</b><span>春与秋其代序</span></a>
-<a data-project-jump data-label="深海科研站" href="#nereid"><b>02</b><span>深海科研站</span></a>
-<a data-project-jump data-label="AK-50" href="#ak50"><b>03</b><span>AK-50</span></a>
-<a data-project-jump data-label="猴头雕刻" href="#monkey"><b>04</b><span>猴头雕刻</span></a>
-<a data-project-jump data-label="聚光灯精灵" href="#sprite"><b>05</b><span>聚光灯精灵</span></a>
-<a data-project-jump data-label="幻想风工作室" href="#studio"><b>06</b><span>幻想风工作室</span></a>
-<a data-project-jump data-label="夜间办公室" href="#office"><b>07</b><span>夜间办公室</span></a></nav>
-  <a class="rail-skills" href="#skills"><span>↗</span> Agent Skills</a>
-  <a class="rail-resources" href="#resources"><span>↓</span> 作品资料</a>
+<a data-project-jump data-label="Agent Skills" href="#skills"><b>02</b><span>Agent Skills</span></a>
+<a data-project-jump data-label="NEREID 前期参考" href="#nereid-ref"><b>03</b><span>前期参考</span></a>
+<a data-project-jump data-label="深海科研站" href="#nereid"><b>04</b><span>深海科研站</span></a>
+<a data-project-jump data-label="AK-50" href="#ak50"><b>05</b><span>AK-50</span></a>
+<a data-project-jump data-label="猴头雕刻" href="#monkey"><b>06</b><span>猴头雕刻</span></a>
+<a data-project-jump data-label="聚光灯精灵" href="#sprite"><b>07</b><span>聚光灯精灵</span></a>
+<a data-project-jump data-label="幻想风工作室" href="#studio"><b>08</b><span>幻想风工作室</span></a></nav>
+    <a class="rail-resources" href="#resources"><span>↓</span> 作品资料</a>
 </aside>
 
 <main>
@@ -125,41 +126,88 @@
   </div>
 </article>
 
-<section class="workflow-feature wrap" id="ai-workflow" aria-labelledby="ai-workflow-title">
-  <div class="wf-heading"><div><p class="eyebrow">Human-led · Agent Workflow</p><h2 id="ai-workflow-title">我定方向，Agent 协作制作。</h2></div><span class="wf-status">程序已实现 · 局部验证</span></div>
-  <p class="wf-intro">我与 Claude Code 沟通，由它统筹 Codex 和各制作工具。先批量生成设计图，经我确认，再进入 Blender 三维制作。</p>
-  <div class="wf-canvas">
-    <div class="wf-toolbar"><span><i class="wf-dot wf-human-dot"></i>我的判断 <i class="wf-dot wf-agent-dot"></i>Agent 与工具</span><span class="wf-hint">点击节点，查看分工 <span aria-hidden="true">↙</span></span></div>
-    <div class="wf-board" role="group" aria-label="从我的需求到三维交付的十个流程节点">
-      <svg class="wf-wires" aria-hidden="true" focusable="false"><defs><marker id="wf-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="currentColor" stroke-width="1.1"/></marker></defs><g class="wf-paths"></g></svg>
-      <button type="button" class="wf-node wf-human" id="wf-brief" data-wf-index="0" aria-pressed="true" aria-controls="wf-detail" style="--wf-col:1;--wf-row:1"><span class="wf-node-top"><span class="wf-number">01</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">我</span><span class="wf-role">提出需求与创作方向</span><span class="wf-tag">CREATIVE DIRECTION</span></button>
-      <button type="button" class="wf-node wf-agent" id="wf-plan" data-wf-index="1" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:2;--wf-row:1"><span class="wf-node-top"><span class="wf-number">02</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">Claude Code</span><span class="wf-role">主脑 · 拆解与统筹</span><span class="wf-tag">ORCHESTRATOR</span></button>
-      <button type="button" class="wf-node wf-agent" id="wf-generate" data-wf-index="2" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:3;--wf-row:1"><span class="wf-node-top"><span class="wf-number">03</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">Codex CLI</span><span class="wf-role">编辑 ComfyUI 批量生图工作流<br>或调用 GPT Image</span><span class="wf-tag">GPT-6 ASTRA</span></button>
-      <button type="button" class="wf-node wf-tool" id="wf-images" data-wf-index="3" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:4;--wf-row:1"><span class="wf-node-top"><span class="wf-number">04</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">ComfyUI / GPT Image</span><span class="wf-role">按设定批量生成候选图片</span><span class="wf-tag">IMAGE GENERATION</span></button>
-      <button type="button" class="wf-node wf-human" id="wf-approval" data-wf-index="4" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:5;--wf-row:1"><span class="wf-node-top"><span class="wf-number">05</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">我</span><span class="wf-role">审核图片 · 确认风格</span><span class="wf-tag">HUMAN APPROVAL</span></button>
-      <button type="button" class="wf-node wf-agent" id="wf-dispatch" data-wf-index="5" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:5;--wf-row:2"><span class="wf-node-top"><span class="wf-number">06</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">Claude Code</span><span class="wf-role">接收确认 · 派发三维任务</span><span class="wf-tag">ORCHESTRATOR</span></button>
-      <button type="button" class="wf-node wf-agent" id="wf-model" data-wf-index="6" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:4;--wf-row:2"><span class="wf-node-top"><span class="wf-number">07</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">Codex CLI</span><span class="wf-role">执行三维制作任务</span><span class="wf-tag">GPT-6 ASTRA</span></button>
-      <button type="button" class="wf-node wf-tool" id="wf-mcp" data-wf-index="7" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:3;--wf-row:2"><span class="wf-node-top"><span class="wf-number">08</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">MCP 连接</span><span class="wf-role">把任务传给 Blender</span><span class="wf-tag">TOOL CONNECTION</span></button>
-      <button type="button" class="wf-node wf-tool" id="wf-blender" data-wf-index="8" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:2;--wf-row:2"><span class="wf-node-top"><span class="wf-number">09</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">Blender</span><span class="wf-role">建模 · 材质 · 输出</span><span class="wf-tag">3D PRODUCTION</span></button>
-      <button type="button" class="wf-node wf-human" id="wf-review" data-wf-index="9" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:1;--wf-row:2"><span class="wf-node-top"><span class="wf-number">10</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">我</span><span class="wf-role">查看成果 · 确认交付</span><span class="wf-tag">FINAL REVIEW</span></button>
-      <span class="wf-return-label" aria-hidden="true">未确认 · 调整后重提</span>
-    </div>
-    <div class="wf-detail" id="wf-detail" role="region" aria-live="polite" aria-labelledby="wf-detail-title">
-      <div class="wf-detail-heading"><span class="wf-detail-number">01 / 10</span><h3 id="wf-detail-title">我 · 提出需求与创作方向</h3></div>
-      <dl><div><dt>输入</dt><dd>项目目标、使用场景与参考风格。</dd></div><div><dt>处理</dt><dd>决定做什么、服务什么画面，明确资产清单、视觉方向和交付要求。</dd></div><div><dt>输出</dt><dd>一份明确的创作需求，交给 Claude Code。</dd></div></dl>
-    </div>
+<!-- LightAI：沿用原站视觉，展示 Skill 与真实实践证据 -->
+<section class="lightai-skills wrap" id="skills" aria-labelledby="skills-title">
+  <div class="skill-heading reveal">
+    <p class="eyebrow">Agent Skills</p>
+    <h2 id="skills-title">Agent Skills · 让制作经验可复用</h2>
+    <p class="skill-intro">围绕三维美术制作，拆解需求、组织 Agent 协作并检查输出；把重复遇到的问题整理为指令、参考规则与交付规范。</p>
   </div>
-  <div class="wf-footer"><p><span>验证进展</span> 已实现候选登记、审批、状态管理与任务调度程序。原生生图与 3 张概念图登记已有实测记录。Claude Code 主导的完整链路、指定生图后端及 Blender 三维串联待验证。</p><a href="https://github.com/KKKKKennys/ai-asset-workflow" target="_blank" rel="noopener noreferrer">查看工作流项目 <span aria-hidden="true">↗</span></a></div>
-  <script type="application/json" id="wf-node-data">[{"id": "brief", "name": "我", "role": "提出需求与创作方向", "tag": "CREATIVE DIRECTION", "kind": "human", "input": "项目目标、使用场景与参考风格。", "process": "决定做什么、服务什么画面，明确资产清单、视觉方向和交付要求。", "output": "一份明确的创作需求，交给 Claude Code。"}, {"id": "plan", "name": "Claude Code", "role": "主脑 · 拆解与统筹", "tag": "ORCHESTRATOR", "kind": "agent", "input": "我的需求、参考资料与资产清单。", "process": "统一风格约束，将任务拆成可执行批次，为 Codex CLI 准备提示词、输出位置与检查要求。", "output": "生图任务包与执行顺序。"}, {"id": "generate", "name": "Codex CLI", "role": "编辑 ComfyUI 批量生图工作流，或调用 GPT Image", "tag": "GPT-6 ASTRA", "kind": "agent", "input": "Claude Code 下发的生图任务包。", "process": "按任务配置 ComfyUI 的批量生图工作流，或调用 GPT Image；整理提示词、参数与生成结果。", "output": "候选图片与执行回执，返回 Claude Code 汇总。"}, {"id": "images", "name": "ComfyUI / GPT Image", "role": "按设定批量生成候选图片", "tag": "IMAGE GENERATION", "kind": "tool", "input": "风格约束、道具描述与所需视图。", "process": "按配置的工作流或调用参数批量出图，保持同组图片的风格、配色和材质方向。", "output": "同一风格的场景或道具设计图，供我审核。"}, {"id": "approval", "name": "我", "role": "审核图片 · 确认风格", "tag": "HUMAN APPROVAL", "kind": "human", "input": "Claude Code 汇总的候选图与生成记录。", "process": "检查风格统一性、结构可读性和制作可行性。不满意时把修改意见交给 Claude Code，重新安排生图；确认后进入三维制作。", "output": "选定图片、修改意见与明确确认记录。"}, {"id": "dispatch", "name": "Claude Code", "role": "接收确认 · 派发三维任务", "tag": "ORCHESTRATOR", "kind": "agent", "input": "我确认的设计图与具体要求。", "process": "固定本次使用的参考版本，将形体、分件、材质、场景组织和交付要求整理成建模任务包。", "output": "三维制作任务，交由 Codex CLI 执行。"}, {"id": "model", "name": "Codex CLI", "role": "执行三维制作任务", "tag": "GPT-6 ASTRA", "kind": "agent", "input": "Claude Code 派发的建模任务与参考图。", "process": "拆解 Blender 操作步骤，通过 MCP 调用工具；根据回传的场景信息和预览定位问题并调整。", "output": "场景操作、阶段预览和执行记录。"}, {"id": "mcp", "name": "MCP 连接", "role": "把任务传给 Blender", "tag": "TOOL CONNECTION", "kind": "tool", "input": "Codex 发出的工具调用。", "process": "连接 Agent 与 Blender，传递建模或脚本指令，并将软件执行结果回传给 Codex。", "output": "可回查的操作结果、场景状态与预览。"}, {"id": "blender", "name": "Blender", "role": "建模 · 材质 · 输出", "tag": "3D PRODUCTION", "kind": "tool", "input": "已确认的参考图及制作指令。", "process": "按参考制作形体与结构，配置材质，检查比例和连接关系；保留可编辑工程，再输出所需文件。", "output": "模型、预览图、可编辑工程与导出文件。"}, {"id": "review", "name": "我", "role": "查看成果 · 确认交付", "tag": "FINAL REVIEW", "kind": "human", "input": "经 Codex 回报、由 Claude Code 汇总的模型预览与交付清单。", "process": "对照需求检查效果与完整性，提出修改意见；由 Claude Code 继续调度修订，直到满足本次交付要求。", "output": "确认后的三维资产，连同过程记录归档。"}]</script>
+  <article class="glass skill-card scene-craft-feature reveal" aria-labelledby="scene-craft-title">
+    <div><div class="skill-meta"><span>SCENE CRAFT / SKILL CATALOG</span><span>40 INDEPENDENT SKILLS</span></div>
+      <h3 id="scene-craft-title">Kenny Scene Craft</h3><p class="skill-subtitle">40 项独立场景 Skill</p>
+      <p class="skill-description">面向环境、道具、动画与资产交付，为每项任务编写独立的触发描述、制作步骤和验收要求。由 Kenny 在 Agent 辅助下整理，供 Agent 按任务读取。</p>
+      <ul class="scene-craft-counts" aria-label="技能分组"><li><b>12</b> 核心制作</li><li><b>8</b> 专项制作</li><li><b>9</b> 交付表现</li><li><b>11</b> 动态与风格</li></ul>
+      <div class="skill-v2-actions"><a class="skill-repo" href="skills/kenny-scene-craft.html">查看 40 项技能目录 <span aria-hidden="true">↗</span></a></div>
+      <p class="skill-v2-note">V0.1.0 · 项目展示，源码暂未公开</p>
+    </div>
+  </article>
+  <div class="skill-grid">
+    <article class="glass skill-card reveal">
+      <div class="skill-meta"><span>01 / ASSET PIPELINE</span><span>BLENDER</span></div>
+      <h3>Blender Asset Pipeline</h3><p class="skill-subtitle">让资产整理有范围、有规则、有交付记录。</p>
+      <p class="skill-description">为 Agent 编写资产整理 Skill，约定批量命名、材质与贴图检查、导出及回读流程。重点处理共享数据、重名冲突和异常项。</p>
+      <ul class="skill-points">
+        <li><b>修改边界</b><span>先确认对象范围；“仅检查”任务只给问题清单。</span></li>
+        <li><b>异常处理</b><span>重名先做映射；共享网格、库链接与不确定材质单独判断。</span></li>
+        <li><b>交付状态</b><span>分别记录已导出、回读结果、失败及待确认项。</span></li>
+      </ul>
+      <p class="skill-scope"><strong>已完成：</strong>V2 指令、计划检查器、调用示例与逐资产交付模板。检查器验证计划一致性，实际资产仍在使用时核验。</p>
+      <div class="skill-v2-actions"><a class="skill-repo" href="skills/blender-asset-pipeline.html">详细介绍与使用 <span aria-hidden="true">↗</span></a><button class="skill-install-copy" type="button" data-install-copy="blender-asset-pipeline">复制安装指令</button></div><p class="skill-v2-note">V2.0.0 · 复制后粘贴到 Agent 聊天框</p>
+    </article>
+    <article class="glass skill-card reveal" style="--d:.08s">
+      <div class="skill-meta"><span>02 / CAMERA LANGUAGE</span><span>50 SHOTS</span></div>
+      <h3>Camera Shot Library</h3><p class="skill-subtitle">先明确观看目的，再组织运动与检查。</p>
+      <p class="skill-description">组织 Agent 阅读、分析影视相关资料与作品，整理 50 张镜头卡、7 类用途。将构图、运动轨迹、速度变化、停顿和检查重点写成操作指引，适配 Blender 原生运镜与 Remotion 后期。</p>
+      <ul class="skill-points">
+        <li><b>先看整体</b><span>建立完整轮廓与支撑关系，再进入细节。</span></li>
+        <li><b>运动有目的</b><span>拆装解释结构，空间运镜说明连接，停顿留出阅读时间。</span></li>
+        <li><b>逐项检查</b><span>核对完整构图、穿插、遮挡、时序与画面连续性。</span></li>
+      </ul>
+      <p class="skill-scope">镜头卡已用在 <a data-project-jump href="#nereid">NEREID 短片</a> 与 <a data-project-jump href="#ak50">AK-50 拆装动画</a>。V2 增加镜头检索、帧区间与双层对齐检查；结合主体、空间和音乐调整参数。</p>
+      <div class="skill-v2-actions"><a class="skill-repo" href="skills/camera-shot-library.html">详细介绍与使用 <span aria-hidden="true">↗</span></a><button class="skill-install-copy" type="button" data-install-copy="camera-shot-library">复制安装指令</button></div><p class="skill-v2-note">V2.0.0 · 复制后粘贴到 Agent 聊天框</p>
+    </article>
+  </div>
+
+
+
+  <article class="skill-refinement glass reveal" id="skill-refinement" aria-labelledby="refinement-title">
+    <div class="practice-heading"><p class="eyebrow">Practice → Skill Rules</p><h3 id="refinement-title">在项目中检查效果，持续完善镜头规则。</h3><p>在实际制作中检查镜头卡的应用效果，将发现的问题、修订方法和复查结果补充到检查规则中。</p></div>
+    <dl class="refinement-rows">
+      <div><dt>发现</dt><dd>提高流畅度的方案可能引入结构损伤；仅确认文件生成，不能说明画面合格。</dd></div>
+      <div><dt>规则沉淀</dt><dd>将结构可读性、运动连续性、同帧对照与交付规格拆开检查；保留“问题 → 证据位置 → 实际改动 → 复查结果”的记录方式。</dd></div>
+      <div><dt>当前状态</dt><dd>镜头库已包含检查清单与优化记录格式；NEREID 短片的六处问题位置已完成回查。</dd></div>
+    </dl>
+    <a class="refinement-link" href="https://github.com/KKKKKennys/camera-shot-library/blob/main/references/review.md" target="_blank" rel="noopener noreferrer">查看仓库中的镜头检查清单 ↗</a>
+  </article>
+  <p class="skill-footnote reveal">作者与维护：李铿 Kenny · 各项目的许可、指令与使用说明可在仓库查看</p>
 </section>
 
-<!-- 目录 -->
+<!-- NEREID 前期参考（同 PDF 第 6 页）。下排标题里的“实际用的”不能删：NEREID 当时用的是 GPT Image 参考图，ComfyUI 这组是后来做的 -->
+<article class="project" id="nereid-ref" aria-labelledby="nereid-ref-title">
+  <header class="project-heading"><div class="num">03</div><div class="title"><h2 id="nereid-ref-title">NEREID<br>PRE-PRODUCTION REFERENCE</h2><p>NEREID 前期参考 · 个人项目 · 先出参考图定构图和氛围，模型、材质、灯光在 Blender 里完成</p></div></header>
+  <section class="block wrap nref">
+    <div class="nref-head reveal"><div><p class="eyebrow">ComfyUI · Text to Image</p><h3>本地 ComfyUI 出参考图</h3></div><p class="nref-note">Flux.1 dev（fp8）文生图 · 1216×912 · 28 步 · 固定种子 · 本机 RX 7900 XTX</p></div>
+    <div class="nref-grid">
+      <figure class="reveal"><img width="1216" height="912" src="assets/img/nref-ext-800.webp" srcset="assets/img/nref-ext-800.webp 800w, assets/img/nref-ext-1216.webp 1216w" sizes="(min-width: 900px) 24vw, 46vw" alt="ComfyUI 文生图参考 · 外景" loading="lazy" decoding="async"><figcaption>外景</figcaption></figure>
+      <figure class="reveal"><img width="1216" height="912" src="assets/img/nref-ctrl-800.webp" srcset="assets/img/nref-ctrl-800.webp 800w, assets/img/nref-ctrl-1216.webp 1216w" sizes="(min-width: 900px) 24vw, 46vw" alt="ComfyUI 文生图参考 · 控制室" loading="lazy" decoding="async"><figcaption>控制室</figcaption></figure>
+      <figure class="reveal"><img width="1216" height="912" src="assets/img/nref-bed-800.webp" srcset="assets/img/nref-bed-800.webp 800w, assets/img/nref-bed-1216.webp 1216w" sizes="(min-width: 900px) 24vw, 46vw" alt="ComfyUI 文生图参考 · 卧室" loading="lazy" decoding="async"><figcaption>卧室</figcaption></figure>
+      <figure class="reveal"><img width="509" height="382" src="assets/img/nref-nodes-509.webp" alt="ComfyUI 文生图节点图" loading="lazy" decoding="async"><figcaption>节点图</figcaption></figure>
+    </div>
+    <div class="nref-head second reveal"><div><p class="eyebrow">Reference → Blender</p><h3>NEREID 实际用的参考图（GPT Image）→ Blender 成品</h3></div></div>
+    <div class="nref-grid nref-pairs">
+      <div class="nref-pair"><figure class="reveal"><img width="1200" height="900" src="assets/img/nref-gpt-07-800.webp" srcset="assets/img/nref-gpt-07-800.webp 800w, assets/img/nref-gpt-07-1200.webp 1200w" sizes="(min-width: 900px) 24vw, 46vw" alt="NEREID 参考图 · 左侧整体" loading="lazy" decoding="async"><figcaption>参考图 · 左侧整体</figcaption></figure><figure class="reveal"><img width="1600" height="1200" src="assets/img/nref-final-07-800.webp" srcset="assets/img/nref-final-07-800.webp 800w, assets/img/nref-final-07-1600.webp 1600w" sizes="(min-width: 900px) 24vw, 46vw" alt="NEREID Blender 成品 · 左侧整体" loading="lazy" decoding="async"><figcaption>Blender 成品</figcaption></figure></div>
+      <div class="nref-pair"><figure class="reveal"><img width="1200" height="900" src="assets/img/nref-gpt-05-800.webp" srcset="assets/img/nref-gpt-05-800.webp 800w, assets/img/nref-gpt-05-1200.webp 1200w" sizes="(min-width: 900px) 24vw, 46vw" alt="NEREID 参考图 · 实验台" loading="lazy" decoding="async"><figcaption>参考图 · 实验台</figcaption></figure><figure class="reveal"><img width="1600" height="1200" src="assets/img/nref-final-05-800.webp" srcset="assets/img/nref-final-05-800.webp 800w, assets/img/nref-final-05-1600.webp 1600w" sizes="(min-width: 900px) 24vw, 46vw" alt="NEREID Blender 成品 · 实验台" loading="lazy" decoding="async"><figcaption>Blender 成品</figcaption></figure></div>
+    </div>
+  </section>
+</article>
+
 
 <!-- 01 NEREID -->
 <article class="project" id="nereid">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">02</div><div class="title"><h2>NEREID<br>DEEP-SEA RESEARCH STATION</h2><p>NEREID 深海科研站 · 个人项目 · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">04</div><div class="title"><h2>NEREID<br>DEEP-SEA RESEARCH STATION</h2><p>NEREID 深海科研站 · 个人项目 · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#05080f" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/nereid-v56-poster.webp" data-src="assets/video/nereid-v56" aria-label="NEREID 深海科研站 V56 展示短片" controls preload="metadata"><source src="assets/video/nereid-v56-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/nereid-v56-1080.mp4" type="video/mp4"></video>
 
@@ -168,10 +216,9 @@
 
 
 
-      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Python · Remotion</div><div><span>DELIVERY</span>9 个 4K 机位 · 1080P 展示短片</div><div><span>MY ROLE</span>参考拆解、与 Agent 配合调整场景、材质与灯光判断、多机位核对及后期验收。</div></div>
+      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Remotion</div><div><span>DELIVERY</span>9 个 4K 机位 · 1080P 展示短片</div><div><span>MY ROLE</span>参考拆解、与 Agent 配合调整场景、材质与灯光判断、多机位核对及后期验收。</div></div>
     </div>
   </section>
-<section class="project-workflow wrap" id="nereid-workflow"><div class="workflow-heading reveal"><p class="eyebrow">Agent-assisted production · 制作流程</p><h3>把空间与氛围需求，拆成可迭代的制作任务。</h3><p>拆解场景结构、机位、材质与灯光需求，结合 Claude、Codex 与 Blender 推进 Agent 协作制作，通过多机位对照修订空间关系与画面表现。制作白模到成品的展示动画，调整镜头移动、转场与材质显现的节奏，根据预览逐项处理画面变形、遮挡和衔接问题。</p></div><dl class="workflow-tools reveal"><div><dt>Claude / Codex · MCP · Blender Python</dt><dd>拆解需求，连接制作软件，组织脚本执行与反馈修订</dd></div><div><dt>Blender / Cycles</dt><dd>几何、节点材质、水下布光与多机位渲染</dd></div><div><dt>Substance Painter</dt><dd>资产贴图与表面细节制作</dd></div><div><dt>Remotion / FFmpeg</dt><dd>短片编排、中心显色、视频与音轨核对</dd></div></dl><ol class="workflow-steps"><li class="reveal"><span>01 / 拆解</span><h4>先约定空间关系</h4><p>把舱室连接、设备支撑、电线走向和镜头可见范围分别列为任务，明确本轮修改与保留的部分。</p></li><li class="reveal"><span>02 / 迭代</span><h4>用实际画面反馈给 Agent</h4><p>结合多机位预览标出结构和受光问题，辅助调整对象、材质与光源；逐轮确认后再批量输出。</p></li><li class="reveal"><span>03 / 运镜与交付</span><h4>将镜头卡应用到场景展示</h4><p>组织 Agent 阅读、分析影视相关资料与作品，整理 50 张镜头卡，应用于本项目的构图与运镜设计；检查画面与衔接后，交付 9 个 4K 机位及展示短片。</p></li></ol></section>
 
   <section class="hgallery scene">
     <div class="stage">
@@ -185,62 +232,13 @@
       </div>
     </div>
   </section>
-<div class="project-shot-study wrap" id="nereid-camera-notes">
-<section class="project-center-reveal" id="nereid-center-reveal" aria-labelledby="nereid-center-title">
-<div class="practice-heading reveal"><p class="eyebrow">NEREID · Shot card in practice</p><h3 id="nereid-center-title">中心显色：由白模展开成品。</h3></div><figure class="shot-example center-shot reveal">
-        <img src="assets/evidence/nereid-reveal.webp" width="960" height="540" alt="NEREID 白模从画面中心逐步显露材质与灯光" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoYAA4APyV6tVGuJ6UisAgBwCSJYwAAR8NM2ywXzMucQADbNI1XXPYDVw73zzCLUSYFsM54toZWj6Y6syWwMXMXzAL89st7MYX7H0rX8L1ekpukLfxaAAAA) center/contain no-repeat">
-        <figcaption><small>01 / 中心显色</small><h4>让材质与灯光的变化可读</h4><p>NEREID 在同机位画面间由中心展开成品。核对两层帧号、显色起点和边界，保持原有运动与音乐时点。</p><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/transition/center-material-reveal.md" target="_blank" rel="noopener noreferrer">查看对应镜头卡 ↗</a></figcaption>
-      </figure>
-</section>
-<section class="nereid-sequence" id="nereid-shot-sequence" aria-labelledby="sequence-title">
-<div class="practice-heading reveal"><p class="eyebrow">NEREID · Full-film shot breakdown</p><h3 id="sequence-title">全片运镜：镜头卡怎样组合成一段叙事。</h3><p>以现有 16.33 秒成片为例，将 11 个镜头段归纳为 7 组，说明观看目的、对应镜头卡，以及三维运动和后期的分工。</p></div>
-<ol class="sequence-list"><li class="sequence-row reveal"><div class="sequence-time"><b>01</b><span>00.00–05.00 s</span></div><figure><img src="assets/evidence/nereid-sequence-build.webp" width="640" height="360" alt="NEREID 白模复原 · 建立整站结构" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA4APyV6tFGuJ6UisAgBwCSJaQAAWSqvhi3MYqkU5IQAAP4yNTY1pH3te2CfIO/x0NHf5lUkQZKtvF/iI0LKZXt3EhgA) center/contain no-repeat"></figure><div class="sequence-copy"><h4>白模复原 · 建立整站结构</h4><p>舱体、支撑和海床逐步出现，先交代科研站的构成与体量。分步复原由物体动画承担，观察机位服务于当前出现的结构。</p><p class="sequence-implementation">Blender：模型动作与相机配合；检查构件出现顺序和整体可读性。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/structure/assembly-sequence.md" target="_blank" rel="noopener noreferrer">分步装配 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/foundation/silhouette-establish.md" target="_blank" rel="noopener noreferrer">全貌建立 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>02</b><span>05.00–09.00 s</span></div><figure><img src="assets/evidence/nereid-sequence-guide.webp" width="640" height="360" alt="NEREID 白模室内导览 · 为彩色段建立方位" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoYAA4APyV8tVIuJ6UisAgBwCSJaQAASo6oTF85eLAA/jo4CxEga0sO5sGWPmv2r0acW+8gvMvBM4aPjR0yyH8HKOAAAA==) center/contain no-repeat"></figure><div class="sequence-copy"><h4>白模室内导览 · 为彩色段建立方位</h4><p>依次预告主舱、实验区、通道与卧室，再回主舱蓄力。用少量画面交代功能差异，让后续成品段有可对应的空间印象。</p><p class="sequence-detail">5–6 秒主舱 → 6–7 秒实验区 → 7–8 秒通道 → 8–8.67 秒卧室 → 8.67–9 秒回到主舱。</p><p class="sequence-implementation">Blender：各空间机位；后期：按既定切点编排，并保持前段原帧。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/rhythm/opening-teaser.md" target="_blank" rel="noopener noreferrer">短预告开场 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/presentation/three-stop-space.md" target="_blank" rel="noopener noreferrer">三站空间叙事 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>03</b><span>09.00–10.33 s</span></div><figure><img src="assets/evidence/nereid-sequence-control-clay.webp" width="640" height="360" alt="NEREID 主舱显色 · 推入后延续侧向动势" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAwCdASoYAA4APyV8tVIuJ6UisAgBwCSJaQAAaTPlpTdDrgJIAP6BHtJqkSBiU5DYnWWiTkz47y6FXSToYd/w/Re3qAFJas6ThbC2goAAAA==) center/contain no-repeat"></figure><div class="sequence-copy"><h4>主舱显色 · 推入后延续侧向动势</h4><p>9 秒从画面中心展开彩色，在 0.5 秒窗口内完成；相机延续主舱中的运动与侧转，显色过程保持两层画面同机位、同帧。</p><p class="sequence-implementation">Blender：连续空间运动；Remotion：中心遮罩与羽化，分别控制。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/transition/center-material-reveal.md" target="_blank" rel="noopener noreferrer">中心显色 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/foundation/diagonal-dolly.md" target="_blank" rel="noopener noreferrer">斜向接近 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>04</b><span>10.33–11.33 s</span></div><figure><img src="assets/evidence/nereid-sequence-lab-clay.webp" width="640" height="360" alt="NEREID 实验区 · 甩转交接与近距离观察" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAwCdASoYAA4APyWCtlKuKKUisAgBwCSJaQAA3X9DRAAA9WgjLE07eToXQIEPNE2uF1sLeg1tfAwodS4+gAAA) center/contain no-repeat"></figure><div class="sequence-copy"><h4>实验区 · 甩转交接与近距离观察</h4><p>主舱收尾的转向接入实验区，随后接近实验台并侧移。将较快运动集中在接缝，给实验设备和台面关系留出可读画面。</p><p class="sequence-implementation">Blender：相邻镜头朝向、路径与速度配合；核对切点前后的运动方向。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/transition/whip-bridge.md" target="_blank" rel="noopener noreferrer">甩镜衔接 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/foundation/lateral-track.md" target="_blank" rel="noopener noreferrer">横向滑轨 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>05</b><span>11.33–12.33 s</span></div><figure><img src="assets/evidence/nereid-sequence-corridor-clay.webp" width="640" height="360" alt="NEREID 连接通道 · 门心锁定与轴向回收" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAwCdASoYAA4APyV+uVMuKCYisAgBwCSJaQAAVGL/+f+NloQAAP1ndO8m7egu7iKc0LfMn/OH3gAR8l63CRw8IX8AM+Tztvy2yZSdjgAAAA==) center/contain no-repeat"></figure><div class="sequence-copy"><h4>连接通道 · 门心锁定与轴向回收</h4><p>以门心作为观察目标，沿通道轴线推进后回收。保持方向参照，利用门框与墙体说明纵深，避免转向时视线突然漂移。</p><p class="sequence-implementation">Blender：目标点与相机位置分开控制；核对门心、路径与空间边界。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/space/corridor-travel.md" target="_blank" rel="noopener noreferrer">通道穿行 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/transition/direction-match.md" target="_blank" rel="noopener noreferrer">同向接镜 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>06</b><span>12.33–13.67 s</span></div><figure><img src="assets/evidence/nereid-sequence-bedroom-clay.webp" width="640" height="360" alt="NEREID 卧室 · 由床品带出书桌和全貌" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAwCdASoYAA4APyWMuVQuKqWjMAgBwCSJaQAAB+GbhrAAAP0UnHcmrd75OioVRUAvQWAnDp7g2uVqxOkuTNI+PUaksUJFu7XIDcTAAAA=) center/contain no-repeat"></figure><div class="sequence-copy"><h4>卧室 · 由床品带出书桌和全貌</h4><p>机位向床品靠近，再改变观察点揭示书桌与房间关系。用位置、朝向和速度的变化跟随节奏，不把每次重拍都做成停顿。</p><p class="sequence-implementation">Blender：连续轨迹与观察点联动；核对局部进入、环境揭示和段落收口。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/space/dive-settle.md" target="_blank" rel="noopener noreferrer">俯冲落定 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/foundation/context-pullback.md" target="_blank" rel="noopener noreferrer">后撤交代环境 ↗</a></div></div></li><li class="sequence-row reveal"><div class="sequence-time"><b>07</b><span>13.67–16.33 s</span></div><figure><img src="assets/evidence/nereid-sequence-closing-clay.webp" width="640" height="360" alt="NEREID 全站收束 · 环绕、横掠与抬升后撤" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAwCdASoYAA4APyV6tFGuJ6UisAgBwCSJaQAAVIrGLfMCgjAA/iMdQAhaNW65+GIMC1MFta3UX4qhB0HCsAAA) center/contain no-repeat"></figure><div class="sequence-copy"><h4>全站收束 · 环绕、横掠与抬升后撤</h4><p>回到外景，围绕科研站转位，近推后沿主舱横掠，再回拉、抬升带出完整环境。空间关系落回全站，结束时继续保留主角的完整轮廓。</p><p class="sequence-implementation">Blender：真实相机环绕与升降；原音乐时点驱动速度变化，检查生物与主体遮挡。</p><div class="sequence-card-links"><span>对应镜头卡</span><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/space/quarter-orbit.md" target="_blank" rel="noopener noreferrer">四分之一环绕 ↗</a><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/presentation/closing-withdrawal.md" target="_blank" rel="noopener noreferrer">后撤收束 ↗</a></div></div></li></ol>
-<div class="sequence-callout reveal"><p class="eyebrow">调用思路</p><p>先给出已有场景、素材和固定时长 → 按观看目的选卡 → 明确相机、物体动画与后期的职责 → 按音乐时点细化路径和速度 → 回查主体、遮挡与镜头衔接。</p></div>
-<p class="skill-footnote">时间轴取自当前成片，展示镜头卡在各段画面中的应用。实际时长、速度与组合方式结合空间、主体和原片节奏调整。</p>
-<a class="sequence-return" data-project-jump href="#nereid">查看 NEREID 作品与完整视频 ↗</a>
-</section>
-</div>
-
-  <section class="steps scene" style="--ar:3/2">
-    <div class="stage">
-      <div class="head"><p class="eyebrow">Iteration · 同一机位的迭代</p></div>
-      <div class="frames">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZACdLwABye9FAjyhOp5JRpAA/uMONQum2w9VnL4nBUwI1JlpMR2baYfOhvuzo6GJPXmTWHlcH8zEsNMdnrLEem80kbSZWMy4JWay3ifAFUGbe1IeUyoWbGYxAAAA) center/cover no-repeat" width="1200" height="800" class="frame" src="assets/img/nereid-v12-1200.webp" srcset="assets/img/nereid-v12-800.webp 800w, assets/img/nereid-v12-1200.webp 1200w" sizes="(min-width: 900px) 70vw, 92vw" alt="V12" loading="lazy">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdMoRwAB3gNJI7G1jmJZoNQAD+6/51cKF89vtvTVdUvm6dPB9G3d9lYY7J0DF2QuSsYalXeHwE9hYjHCVcpDy9+17uf1BOj2Udwrwkh8f9Hn1zs9E1nZIHSZ3a81K0iE4AAAA=) center/cover no-repeat" width="1000" height="667" class="frame" src="assets/img/nereid-v47-1000.webp" srcset="assets/img/nereid-v47-800.webp 800w, assets/img/nereid-v47-1000.webp 1000w" sizes="(min-width: 900px) 70vw, 92vw" alt="V47" loading="lazy">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoAC2V0zkwR2VdaI36404AD+7qkICmdGlATQ5AyQgKKbR3hq/BBzHyTqcuXFtwyp8n0a78kqun+SW08yO+IVW3MwgWfXe/5W1JE8QWSZqKEWZb4Yzp0IhwvVh1JMAAAA) center/cover no-repeat" width="1400" height="933" class="frame" src="assets/img/nereid-v48-1400.webp" srcset="assets/img/nereid-v48-800.webp 800w, assets/img/nereid-v48-1400.webp 1400w" sizes="(min-width: 900px) 70vw, 92vw" alt="V48 定稿" loading="lazy">
-      </div>
-      <ol class="captions">
-        <li><b>V12 · 2026.10.08</b><h3>结构与比例</h3><p>确定圆形主舱、连接通道和球形副舱的布局，按批注还原外壳部件。</p></li>
-        <li><b>V15 – V47 · 2026.10.23</b><h3>光影、海床与整理</h3><p>逐版加入鲸鱼、水下穿透光束和室内设备，海床岩石分出近、中、远层次；V47 做场景合批和大纲整理。</p></li>
-        <li><b>V48 · 2026.10.24 · FINAL</b><h3>做旧与定稿</h3><p>外壳做旧、岩石受光边缘、室内陈设细化，九个机位一起出 4K 定稿。</p></li>
-      </ol>
-      <div class="dots"><i></i><i></i><i></i></div>
-    </div>
-  </section>
-
-  <section class="block wrap nereid-how"><div class="reveal"><p class="eyebrow">How I work</p><p class="how-summary">先拆解需求，以 Agent 协作推进制作；通过多机位对照检查结果，并保留版本与交付记录。</p></div></section>
-<article class="practice-case wrap" id="workflow-case" aria-labelledby="workflow-title">
-    <div class="practice-heading reveal"><p class="eyebrow">Problem → Decision → Review</p><h3 id="workflow-title">NEREID：流畅度处理，不能破坏结构。</h3><p>一次 Agent 协作后期任务的方案筛选与效果检查。依据既有 V56 制作约定、失败试验与终检记录整理。</p></div>
-    <ol class="case-steps">
-      <li class="reveal"><span>01 / 发现问题</span><h4>补帧引入新增形变</h4><p>与相邻原帧对照后，发现显示器边框、椅子和门框等结构被拉扯。六个镜头均有需要回查的位置。</p></li>
-      <li class="reveal"><span>02 / 拆解需求</span><h4>把“更流畅”变成约束</h4><p>保留原音乐与拍点；将结构完整、镜头边界、显色起止和输出规格分别列为检查项。</p></li>
-      <li class="reveal"><span>03 / 调整方案</span><h4>保留干净原帧</h4><p>弃用形变补帧，沿用原始 30fps 画面，以轻量后期衔接镜头；限定 9 秒开始中心显色。</p></li>
-      <li class="reveal"><span>04 / 核对结果</span><h4>回到同一位置复查</h4><p>逐帧回归六处旧问题；终检记录显示新增伪影已消失，原 AAC 音乐码流与时间戳保持一致。</p></li>
-    </ol>
-    <figure class="case-evidence reveal">
-      <a href="assets/evidence/nereid-interpolation-comparison.jpg" target="_blank" rel="noopener" aria-label="放大查看原帧与失败补帧对照"><img src="assets/evidence/nereid-interpolation-comparison.jpg" width="1920" height="392" alt="左为前一原帧，中为出现拉扯的失败补帧，右为后一原帧" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABQAwCdASoYAAUAPyV6tVGuJ6UisAgBwCSJaQAARzn+CYwsAAD7EJgX+g7XUdIT9Qy3tT7XbAJ3FEYji5AAAA==) center/contain no-repeat"></a>
-      <figcaption><b>失败试验的三帧对照</b><span>左右为相邻原帧，中间为被弃用的补帧。重点看显示器与椅子的结构变化。点击图片可放大。</span></figcaption>
-    </figure>
-    <div class="case-results reveal"><span><b>6 处</b>旧伪影位置完成回归</span><span><b>30 fps / 490 帧</b>正式输出规格</span><span><b>原音轨一致</b>逐包与时间戳核对</span></div>
-    <p class="case-links reveal"><a href="assets/evidence/nereid-six-checks.jpg" target="_blank" rel="noopener">查看六处回归对照 ↗</a><a href="assets/evidence/nereid-v56-review.txt" target="_blank" rel="noopener">查看验收摘要 ↗</a><a data-project-jump href="#nereid">返回深海作品 ↗</a></p>
-
-  </article></article>
+</article>
 
 <!-- 02 AK-50 -->
 <article class="project" id="ak50">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">03</div><div class="title"><h2>AK-50<br>HARD-SURFACE WEAPON</h2><p>AK-50 硬表面武器展示 · 个人项目 · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">05</div><div class="title"><h2>AK-50<br>HARD-SURFACE WEAPON</h2><p>AK-50 硬表面武器展示 · 个人项目 · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#0b1018 url(data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYAA4APu1yrU+pp6QiMAgBMB2JZQC7AB6WS1Arzoye8sAA/vK0uF0X0acBUQJ4s3vMXQQ4Hc6HR42AFU1Thddq6yFEzQyTOzq2k636bG8NDz3ewT9Xr6zGSHwAAA==) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/ak50-poster.webp" data-src="assets/video/ak50" aria-label="AK-50 拆装动画" controls muted preload="metadata"><source src="assets/video/ak50-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/ak50-1080.mp4" type="video/mp4"></video>
 
@@ -249,28 +247,17 @@
 
 
 
-      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Substance Painter · Python</div><div><span>DELIVERY</span>8 张 4K 静帧 · 28 秒 4K 拆装动画</div><div><span>MY ROLE</span>结构分件、Agent 辅助脚本迭代、PBR 材质、拆装与运镜编排，以及运动过程检查。</div></div>
+      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Substance Painter</div><div><span>DELIVERY</span>8 张 4K 静帧 · 28 秒 4K 拆装动画</div><div><span>MY ROLE</span>结构分件、Agent 辅助脚本迭代、PBR 材质、拆装与运镜编排，以及运动过程检查。</div></div>
     </div>
   </section>
-<section class="project-workflow wrap" id="ak50-workflow"><div class="workflow-heading reveal"><p class="eyebrow">Agent-assisted production · 制作流程</p><h3>让 Agent 协作遵循结构，再让镜头解释结构。</h3><p>围绕完整外形、结构拆装与材质细节组织展示。将分件、动作顺序、摆放区域和运镜目标转成具体任务，以 Agent 辅助脚本推进动画，再根据关键帧和穿插检查反复修订。</p></div><dl class="workflow-tools reveal"><div><dt>Agent 协作 / Blender Python</dt><dd>按任务调整分组、动作、相机及检查脚本</dd></div><div><dt>Blender / Cycles</dt><dd>硬表面资产、工作台场景、动画与渲染</dd></div><div><dt>Substance Painter</dt><dd>部件纹理集、磨损层次与 PBR 贴图</dd></div><div><dt>脚本化检查 / 视频编码</dt><dd>运动阶段抽查、帧序核对与成片交付</dd></div></dl><ol class="workflow-steps"><li class="reveal"><span>01 / 组织</span><h4>明确分件与展示顺序</h4><p>按功能组织零件，先交代整体，再观察拆卸、平铺与归位；让每一段镜头都有明确的观看重点。</p></li><li class="reveal"><span>02 / 联动</span><h4>相机跟随当前动作</h4><p>结合镜头卡确定全貌、拆装与细节的观看顺序，通过 Agent 辅助脚本组织零件动作与机位切换，分别调整脱离路径、落点、停留和回收节奏。</p></li><li class="reveal"><span>03 / 修订</span><h4>用检查结果定位修改</h4><p>结合逐帧检查与近景预览发现穿插和遮挡，把问题落到具体零件、帧段与参数，修订后回查。</p></li></ol></section>
-<section class="project-shot-study wrap" id="ak50-shot-cards" aria-labelledby="ak50-shots-title">
-<div class="practice-heading reveal"><p class="eyebrow">AK-50 · Shot cards in practice</p><h3 id="ak50-shots-title">从完整外形，到拆装关系。</h3><p>结合已有展示动画，说明两个镜头卡的观看目的与检查重点。</p></div><div class="shot-grid"><figure class="shot-example reveal" style="--d:.06s">
-        <img src="assets/evidence/ak-overview.webp" width="854" height="480" alt="AK-50 预览中完整外形的建立画面" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APyV6tFGuJ6UisAgBwCSJZQC7ABnIAgqy2dKcAAD+6/8VlnI6NUad3fiIUDdDsC4vLPxrrGOsZob1Ux34TBtS51E2HfjqolasihGm9hUAAAA=) center/contain no-repeat">
-        <figcaption><small>01 / 全貌建立</small><h4>先让观众看清整把枪</h4><p>AK-50 预览开场先交代轮廓与工作台，避免第一眼只看到局部。核对枪口、枪托和支撑是否完整入画。</p><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/foundation/silhouette-establish.md" target="_blank" rel="noopener noreferrer">查看对应镜头卡 ↗</a></figcaption>
-      </figure><figure class="shot-example reveal" style="--d:.12s">
-        <img src="assets/evidence/ak-parts.webp" width="960" height="540" alt="AK-50 拆卸后零件俯视排列画面" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APyWAuVMuKCYisAgBwCSJYwC7AB9D685AEwiOEgAA/tAvTajwgyXwxsdZ9dUvB83Gyig4OzOIO02vTDtf7HdxJXZEI5MP4MAA) center/contain no-repeat">
-        <figcaption><small>02 / 拆开再归位</small><h4>让拆装顺序解释结构</h4><p>AK-50 动画按装配关系拆卸、摆放，再回到完整形态。用俯视停留交代分件，核对脱离路径、落点和归位。</p><a href="https://github.com/KKKKKennys/camera-shot-library/blob/main/cards/structure/explode-return.md" target="_blank" rel="noopener noreferrer">查看对应镜头卡 ↗</a></figcaption>
-      </figure></div>
-<p class="skill-footnote">镜头卡应用于完整外形与拆装关系的展示；结合动画检查构图、零件路径和归位。</p>
-</section>
 
   <section class="block two wrap">
     <figure class="rimg reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APu1kqU2ppaQiMAgBMB2JYwCdABsx3PlGhrpsVQAA/uZgVlWRXGIzRnHL+e4lnhukPM00PcTxv0ElPhz4kxLhlZPf8XNHlFTWcfDA/Huxj8rI1IgkOD2uwAAA) center/cover no-repeat" width="1600" height="900" src="assets/img/ak-flatlay-1600.webp" srcset="assets/img/ak-flatlay-800.webp 800w, assets/img/ak-flatlay-1600.webp 1600w, assets/img/ak-flatlay-2400.webp 2400w" sizes="(min-width: 900px) 50vw, 92vw" alt="拆解平铺" loading="lazy"></figure>
-    <div class="reveal" style="--d:.1s"><p class="eyebrow">Animation · 28s 4K</p><h3>把拆装节奏转成动作与机位任务</h3>
+    <div class="reveal" style="--d:.1s"><p class="eyebrow">Animation · 28s 4K</p><h3>拆开、平铺、再归位</h3>
       <ul>
-        <li>按功能组织 11 组零件，把展示顺序和停留位置整理为分段任务</li>
-        <li>Agent 辅助脚本组织零件、机位与时间段，保留独立可调整的动画通道</li>
-        <li>根据运动检查和近景反馈修订路径，再核对拆卸、摆放与归位阶段</li>
+        <li>11 组零件按功能拆分</li>
+        <li>拆卸后俯视平铺，再逐组装回</li>
+        <li>28 秒 4K 拆装动画，见本节开头的视频</li>
       </ul>
     </div>
   </section>
@@ -299,7 +286,7 @@
 
   <section class="block two wrap">
     <figure class="rimg reveal narrow"><img style="background:#0b1018 url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQBACdASoYABoAPu1qq1EppaOiqAqpMB2JaQAAKWXhRkhhs73CIO+bsmadgAAA/sxV0l2x44NZnVyp1rr4cgwuKtIrZjv8OFfNGUCyd7bjJB5Z+CdkLUCYwAA=) center/cover no-repeat" width="800" height="875" src="assets/img/ak-painter-800.webp" alt="Substance Painter 纹理集与图层" loading="lazy"></figure>
-    <div class="reveal" style="--d:.1s"><p class="eyebrow">PBR Textures</p><h3>按部件拆解材质任务</h3>
+    <div class="reveal" style="--d:.1s"><p class="eyebrow">PBR Textures</p><h3>按部件拆分纹理集</h3>
       <p>Substance Painter 里按部件分纹理集（机身、弹匣、护木、握把、倍镜等，4K／2K）。</p>
       <ul>
         <li>大面积边角磨损 → 边缘亮面磨损 → 细方向划痕</li>
@@ -309,13 +296,9 @@
     </div>
   </section>
 
-  <section class="block wrap">
-    <figure class="rimg reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYAAgAPu1mq04ppaQiMAgBMB2JZwDImCHQTcKp2H2GMeAA/svQ0jB34B2jj1zXz3/NAeJhDXAZ4EmnuSmqU7/hOZO9PYPDgIKIv6DqjPG+jVIfgAb8AFjikAA=) center/cover no-repeat" width="1600" height="502" src="assets/img/ak-leverfix-1600.webp" srcset="assets/img/ak-leverfix-800.webp 800w, assets/img/ak-leverfix-1600.webp 1600w" sizes="(min-width: 900px) 80vw, 92vw" alt="拨杆修正前后" loading="lazy"></figure>
-    <div class="reveal"><p class="eyebrow">Detail fix</p><p>倍镜小拨杆根部原来是一条长底板接上去，看起来是贴的；改成曲面底座，让拨杆像是从机件里长出来的。</p></div>
-  </section>
 </article>
 <article class="project" id="monkey">
-      <header class="project-heading"><div class="num">04</div><div class="title"><h2>MONKEY<br>SCULPTURE</h2><p>猴头｜纯手工雕刻 · 个人作品 · 2026.09</p></div></header>
+      <header class="project-heading"><div class="num">06</div><div class="title"><h2>MONKEY<br>SCULPTURE</h2><p>猴头｜纯手工雕刻 · 个人作品 · 2026.09</p></div></header>
       <section class="block wrap monkey-showcase"><p class="eyebrow">FINAL LOOK · 成品展示</p>
       <figure class="monkey-hero reveal"><a href="assets/img/monkey-final-hero-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-hero-1600.webp" srcset="assets/img/monkey-final-hero-800.webp 800w, assets/img/monkey-final-hero-1600.webp 1600w, assets/img/monkey-final-hero-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头手工雕刻成品，完整材质与毛发效果" loading="lazy" decoding="async"></a><figcaption>完整成品 · 皮肤、五官与毛发</figcaption></figure>
       <div class="monkey-finals"><figure class="reveal"><a href="assets/img/monkey-final-front-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-front-1600.webp" srcset="assets/img/monkey-final-front-800.webp 800w, assets/img/monkey-final-front-1600.webp 1600w, assets/img/monkey-final-front-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头成品正面，完整头部与胡须" loading="lazy" decoding="async"></a><figcaption>正面 · 五官与整体比例</figcaption></figure><figure class="reveal"><a href="assets/img/monkey-final-side-2400.webp" target="_blank" rel="noopener"><img src="assets/img/monkey-final-side-1600.webp" srcset="assets/img/monkey-final-side-800.webp 800w, assets/img/monkey-final-side-1600.webp 1600w, assets/img/monkey-final-side-2400.webp 2400w" sizes="(min-width:900px) 43vw, calc(100vw - 40px)" alt="猴头成品侧面，头部轮廓与毛发走向" loading="lazy" decoding="async"></a><figcaption>侧面 · 轮廓与毛发走向</figcaption></figure></div>
@@ -334,7 +317,7 @@
 <article class="project" id="sprite">
   <section class="opener scene has-player">
     <div class="stage">
-<header class="project-heading"><div class="num">05</div><div class="title"><h2>SPOTLIGHT<br>SPRITE</h2><p>聚光灯精灵 · 原创吉祥物 IP · 2026.10</p></div></header>
+<header class="project-heading"><div class="num">07</div><div class="title"><h2>SPOTLIGHT<br>SPRITE</h2><p>聚光灯精灵 · 原创吉祥物 IP · 2026.10</p></div></header>
       <div class="frame is-video">
         <video style="background:#0b1018 url(data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JaQAAetChog8AAP7wt0i2AmHU79MbDxngLzeMAAA=) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/sprite-poster.webp" data-src="assets/video/sprite" aria-label="聚光灯精灵展示短片" controls preload="metadata"><source src="assets/video/sprite-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/sprite-1080.mp4" type="video/mp4"></video>
 
@@ -343,18 +326,17 @@
 
 
 
-      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Python · Remotion / React</div><div><span>DELIVERY</span>原创 IP · 机械绑定与 8 种表情 · 4K 卡点短片</div><div><span>MY ROLE</span>角色结构设定、与 Agent 配合调整模型和绑定、动作检查、镜头组织及后期节奏编排。</div></div>
+      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Remotion</div><div><span>DELIVERY</span>原创 IP · 机械绑定与 8 种表情 · 4K 卡点短片</div><div><span>MY ROLE</span>角色结构设定、与 Agent 配合调整模型和绑定、动作检查、镜头组织及后期节奏编排。</div></div>
     </div>
   </section>
-<section class="project-workflow wrap" id="sprite-workflow"><div class="workflow-heading reveal"><p class="eyebrow">Agent-assisted production · 制作流程</p><h3>从角色设定，到能控制、能检查的展示动画。</h3><p>把舞台聚光灯的结构转成角色语言：挡光板、点阵眼睛、回转座和四肢分别承担造型与动作职责。通过 Agent 辅助脚本迭代模型、机械绑定和表情控制，再将三维镜头交给 Remotion 编排。</p></div><dl class="workflow-tools reveal"><div><dt>Agent 协作 / Blender Python</dt><dd>结构迭代、控制器、表情和动作脚本</dd></div><div><dt>Blender / Cycles</dt><dd>角色模型、机械绑定、投影光束与动画渲染</dd></div><div><dt>Remotion / React</dt><dd>章节、点阵点亮、转场与卡点剪辑</dd></div><div><dt>Python 数据分析</dt><dd>节拍位置、骨骼角度与灯光数据整理</dd></div></dl><ol class="workflow-steps"><li class="reveal"><span>01 / 设定</span><h4>先讲清机械关系</h4><p>明确灯头如何俯仰、支架如何回转、关节如何连接；将外形反馈转换为具体部件的调整任务。</p></li><li class="reveal"><span>02 / 控制</span><h4>把反复操作做成控制项</h4><p>用 Agent 辅助脚本组织机械骨骼、表情切换和灯光开关，测试挥手、下蹲等姿势及运动边界。</p></li><li class="reveal"><span>03 / 编排</span><h4>三维与后期各司其职</h4><p>Blender 输出角色动作与真实灯光，Remotion 组织文字、点阵和节奏；结合已有素材调整剪辑与拍点。</p></li></ol></section>
 
   <section class="block two wrap">
     <figure class="rimg reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA4APu1iqk2ppaQiMAgBMB2JZwAASfpWTb7tw29eAAD+7QjTi6G2Mjq3nRKBJnB0+dq0/iLXX7vzDySrTulFOjpbVQovjb9Je/2eiwAAAA==) center/cover no-repeat" width="1600" height="900" src="assets/img/ip-projection-1600.webp" srcset="assets/img/ip-projection-800.webp 800w, assets/img/ip-projection-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="聚光灯精灵投出名字" loading="lazy"></figure>
-    <div class="reveal" style="--d:.1s"><p class="eyebrow">Concept</p><h3>从造型设定拆出机械约束</h3><p>将挡光板、点阵眼睛、U 形支架与回转座拆成造型和动作需求，借助 Agent 辅助脚本调整比例与连接，再从近景和运动状态核对。</p></div>
+    <div class="reveal" style="--d:.1s"><p class="eyebrow">Concept</p><h3>原型是舞台聚光灯</h3><p>挡光板、点阵眼睛、U 形支架和回转座都保留了灯具结构，同时用来做角色的表情和动作。</p></div>
   </section>
 
   <section class="block wrap">
-    <div class="reveal"><p class="eyebrow">Expressions · 8 种表情</p><h3>把表情切换整理成可控参数</h3><p>用 Agent 辅助脚本组织点阵表情与驱动关系，通过一个属性切换八种表情；配合挡光板动作与关键帧，减少重复设置。</p></div>
+    <div class="reveal"><p class="eyebrow">Expressions · 8 种表情</p><h3>点阵眼睛 · 8 种表情</h3><p>一个属性切换八种表情，配合挡光板动作。</p></div>
     <div class="faces">
       <figure class="reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADQBQCdASoYABYAPu1ur1IppiQiqAgBMB2JZwDIXYx2bzhduQHF8Q/xHg6sZMupzITaeJI30mTwAP70KzPJjTAo6USFe22rVDf2I6enwwnoP0qkbsk3mGd7cxQ5jTM+w3sO5qg1CH/pedbpsa4+TL+HKmbOkElkGxFpNss8J0QB+WghY63iX//4KW9eyaA3J/EILgReAOK/jmT5oWE6jJAyyGgLhGwd7G5+n9U4I71nuLp7gfmRNvScyQ0L9TSjxWS085ASZx2C6W+b50uniXbbfmK4GsomWbPpkeoDSUAAAA==) center/cover no-repeat" width="400" height="375" src="assets/img/ip-face-1-400.webp" alt="平静" loading="lazy"><figcaption class="glass">平静</figcaption></figure>
       <figure class="reveal" style="--d:.05s"><img style="background:#0b1018 url(data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADQBQCdASoYABYAPu1ur1IppiQiqAgBMB2JZwDNiPJ1gHuNIOofxrOOiMXl/9Q4iTjqBNFhpAGkAP70KziSaD0wx4bUIzLSl4I7fgo/CVHCCHGVAL/Yk4/ZsTgzBqPQ3188q7UD05zL+Ge+6MyGeco1ZCy5yrEUzYTBNREF175+MDaqipseA1ew3kHRJy/nQpO7nFpidC7S+3Yuqhj0EvnnCzHTgO66+9tAGLemBUNr+4MpIPXAfrkvryFDX61EENCoM2XP9PNcbLp+hAPlJteBQi+cHgAAAAA=) center/cover no-repeat" width="400" height="375" src="assets/img/ip-face-2-400.webp" alt="开心" loading="lazy"><figcaption class="glass">开心</figcaption></figure>
@@ -373,12 +355,11 @@
       <img class="bones" src="assets/img/ip-rig-bones-1000.webp" srcset="assets/img/ip-rig-bones-600.webp 600w, assets/img/ip-rig-bones-1000.webp 1000w" sizes="(min-width: 900px) 420px, 80vw" alt="骨骼" loading="lazy">
       <span class="glass tag">RIG · 39 BONES</span>
     </div>
-    <div class="reveal" style="--d:.1s"><p class="eyebrow">Rigging</p><h3>以动作测试反推绑定修订</h3>
+    <div class="reveal" style="--d:.1s"><p class="eyebrow">Rigging</p><h3>机械绑定 · 39 根骨骼</h3>
       <ul>
-        <li>分别处理硬壳跟随与软管变形，借助脚本建立控制关系并检查权重表现</li>
+        <li>硬壳跟随骨骼，软管单独变形</li>
         <li>双脚 IK，膝盖只能朝前弯，不会反弓</li>
         <li>活动范围按结构设限：头部左右 ±35°、抬头 14°／低头 8°</li>
-        <li>根据挥手、下蹲等测试反馈修订关节和动作，再回查运动中的穿插</li>
       </ul>
     </div>
   </section>
@@ -386,7 +367,7 @@
   <section class="block two wrap">
     <figure class="rimg reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADQBQCdASoYACAAPu1sq08ppiOiMBgIATAdiWcACBAuhis2+pbNaWHHk88NuhlElV5ut4LcKLGUAP72iLYlOIdWn/BJ523hvXGm5n2joSeTSz5lS6BjPCMqYiAsSAa3QHrHJR7QlPW/lmv8yV8I/f6xTYshIO42V0GjN7lC7YZP98s+2yPqug9swQVA2xKQu6ApSr9GrWksC2Z0OCP+05d7FVhN7RSgKtpr6piGnMXlpkN6WiZUkgXEmY4aUps+GAonWS91eOrWmRCyc5c7ZE1p8g4pVMO3w/SPxNejljfw7vFAAAA=) center/cover no-repeat" width="1200" height="1586" src="assets/img/ip-explode-1200.webp" srcset="assets/img/ip-explode-700.webp 700w, assets/img/ip-explode-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 80vw" alt="结构拆解" loading="lazy"></figure>
     <div>
-      <div class="reveal"><p class="eyebrow">Turntable · 拖动对比</p><h3>成品、白模、线框</h3><p>近 150 个独立零件按结构组织。同一圈转台输出成品、白模和线框，用对照画面复查形体、布线与部件连接。</p></div>
+      <div class="reveal"><p class="eyebrow">Turntable · 拖动对比</p><h3>成品、白模、线框</h3><p>近 150 个独立零件。同一圈转台的成品、白模和线框，可拖动对比。</p></div>
       <div class="compare reveal portrait" style="--ar:1100/1578">
         <img style="background:#0b1018 url(data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBQCdASoYACIAPu1iq04ppaQiKqwBMB2JaQAIEC6HUomd6RC2Hoba2H0xHag1F20CtFgUxwAA/vQrIFX8K+yJD6BKnvtu6wilssQjcsDTW+YP5sFeHiMA0wDlDIvGeVhlL5ospvfxtoI9TB1veSxYdD0cITOMWwMHLG93WLqHwRugKjqQvbqmnikaN0ZNgozCFD1SvQ97af6UhST1iooU9qlOKST0nISt6pIQAAA=) center/cover no-repeat" width="1000" height="1435" class="bot" src="assets/img/ip-turn-wire-1000.webp" srcset="assets/img/ip-turn-wire-600.webp 600w, assets/img/ip-turn-wire-1000.webp 1000w" sizes="(min-width: 900px) 360px, 70vw" alt="线框" loading="lazy">
         <img style="background:#0b1018 url(data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAAAQBgCdASoYACIAPu1qrVCppaQiqqgBMB2JZwDN/ywTnofFNlgKCDDf2MdLJJggaSJ51FVx87Omx0AA/vQlNFuyQl5VpSp0BiOnhcZiDIyra67vD796njKWEuN2F/Z59DFylXqQw+eHO4xESMWvxdQ6infA21OdesvYsN36Ix/VTxowTAcDKWio9Vdb7AIbw+jSFeNjvr2a53MuhjFLTe+eWPYTG3UCLk5mtcgdZkWM2EKTkPFJ+4+gOMSQk4UaBAVyaesNgJpcxMOB2AxZ/mFuJNhuOYRnq1/nbDwd/mHbTm6cD0tJeo5sefCC65QAAAA=) center/cover no-repeat" width="1000" height="1435" class="top" src="assets/img/ip-turn-color-1000.webp" srcset="assets/img/ip-turn-color-600.webp 600w, assets/img/ip-turn-color-1000.webp 1000w" sizes="(min-width: 900px) 360px, 70vw" alt="成品" loading="lazy">
@@ -403,87 +384,29 @@
 <article class="project" id="studio">
   <section class="opener scene">
     <div class="stage">
-<header class="project-heading"><div class="num">06</div><div class="title"><h2>FANTASY<br>CHARACTER STUDIO</h2><p>幻想风角色设计工作室 · 私单（个人接单）· 2026.10</p></div></header>
+<header class="project-heading"><div class="num">08</div><div class="title"><h2>FANTASY<br>CHARACTER STUDIO</h2><p>幻想风角色设计工作室 · 私单（个人接单）· 2026.10</p></div></header>
       <div class="frame"><img width="1600" height="900" src="assets/img/studio-01-1600.webp"
         srcset="assets/img/studio-01-800.webp 800w, assets/img/studio-01-1600.webp 1600w, assets/img/studio-01-2400.webp 2400w"
         sizes="100vw" alt="幻想风角色设计工作室" loading="lazy" style="background:#0b1018 url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdABbQ+32ee24rKGc24ADs/uoQY+jjXCD/iUmsQLOUDbx9NpGk0zRVLof5NxelOn12MHivIQVLX8C3ejXAX1BvMPI/8quOstVvd2Cg7M8XQU1DBCIsJm6Y43Ol2VX2hoeL/dFns95i32YZyj2/c51xSV8n1AwAENlQjE+AAA==) center/cover no-repeat;object-position:58% 50%"></div>
       <div class="shade"></div>
 
 
-      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Python · Three.js</div><div><span>DELIVERY</span>7 个机位 · 4K 静帧 · 客户修订交付</div><div><span>MY ROLE</span>客户需求整理、与 Agent 配合调整空间与陈设、材质灯光统一，以及多机位交付检查。</div></div>
+      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles</div><div><span>DELIVERY</span>7 个机位 · 4K 静帧 · 客户修订交付</div><div><span>MY ROLE</span>客户需求整理、与 Agent 配合调整空间与陈设、材质灯光统一，以及多机位交付检查。</div></div>
     </div>
   </section>
-<section class="project-workflow wrap" id="studio-workflow"><div class="workflow-heading reveal"><p class="eyebrow">Agent-assisted production · 制作流程</p><h3>把客户反馈，转成有对象、有范围的修改单。</h3><p>从参考中拆出拱廊、窗墙、功能区和陈设关系，先用白模确认比例。随后将每轮反馈整理为可执行任务，以 Agent 辅助脚本调整指定对象，并在七个固定机位中核对连带影响。</p></div><dl class="workflow-tools reveal"><div><dt>Agent 协作 / Blender Python</dt><dd>需求整理、对象级修改与批量机位检查</dd></div><div><dt>Blender / Cycles</dt><dd>建筑与家具整合、材质、暖光和正式出图</dd></div><div><dt>Three.js / GLB</dt><dd>早期空间预览、分类检查与相机观察</dd></div><div><dt>版本与核查脚本</dt><dd>记录修改对象，复查材质、变换与交付文件</dd></div></dl><ol class="workflow-steps"><li class="reveal"><span>01 / 对齐</span><h4>先确认白模与机位</h4><p>将客户参考拆成比例、建筑、工作区与陈设要求，先确认空间关系，再进入材质和细节阶段。</p></li><li class="reveal"><span>02 / 执行</span><h4>每轮只改清楚的范围</h4><p>将反馈落到对象名称与具体目标，辅助脚本处理尺寸、排列、连接和材质；保护已确认的机位与内容。</p></li><li class="reveal"><span>03 / 交付</span><h4>从不同角度检查细节</h4><p>检查桌椅是否摆稳、家具是否拥挤、墙面连接是否自然，以及灯光是否符合要求，最后交付 7 张不同角度的 4K 效果图。</p></li></ol></section>
 
   <section class="hgallery scene">
     <div class="stage">
-      <div class="head"><p class="eyebrow">Details · 细节</p><h3>工作室全景、功能分区与陈设细节</h3></div>
+      <div class="head"><p class="eyebrow">Details · 细节</p><h3>工作室全景、功能分区与陈设细节</h3><p class="fine">角色头模为网络资源，非本人制作；品牌标识归客户所有。</p></div>
       <div class="track">
         <figure><img style="background:#0b1018 url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBYeVgHYAGbldlSJqtOGzggA/rxkkq+mzsm6O/UfEiwhyOYs3vHtHo2yHH16WBl7EIQCa3hx0KNimjBghEpgkit+a7O5s16Zi0LsoOeMR+69bnguTS7pNLGk9wt7eCuanSb3XAKwTALAmyrzJJTiUpGg7BRygulV0HjTUvE1eFf/4zLL5fT+e3NqKamBve+ygAAA) center/cover no-repeat" width="1600" height="900" src="assets/img/studio-02-1600.webp" srcset="assets/img/studio-02-800.webp 800w, assets/img/studio-02-1600.webp 1600w" sizes="(min-width: 900px) 62vw, 84vw" alt="完整布局" loading="lazy"><figcaption><b>02</b>完整布局与家具</figcaption></figure>
         <figure><img style="background:#0b1018 url(data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgAxuo0oibmqiUNGFrWAD+41vSjr45AxRhrqWbkyy/9EDpyPvQrf/DGRk5cavafIi6SSTpjjnJs5CD5hWnrFNT8zhpHLJZUmh0RdNyStf81NtZFx6OALr3QU8Zu5SGAmgDzQ7oip5kXR3+it3GVvKqHKZY6tbcmsoI2zMfy9VB/GAAAA==) center/cover no-repeat" width="1600" height="900" src="assets/img/studio-04-1600.webp" srcset="assets/img/studio-04-800.webp 800w, assets/img/studio-04-1600.webp 1600w" sizes="(min-width: 900px) 62vw, 84vw" alt="头架与缝纫区" loading="lazy"><figcaption><b>04</b>头架与缝纫区</figcaption></figure>
+        <figure><img style="background:#0b1018" width="1600" height="900" src="assets/img/studio-05-1600.webp" srcset="assets/img/studio-05-800.webp 800w, assets/img/studio-05-1600.webp 1600w" sizes="(min-width: 900px) 62vw, 84vw" alt="高位俯视" loading="lazy"><figcaption><b>05</b>高位俯视</figcaption></figure>
         <figure><img style="background:#0b1018 url(data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACwAwCdASoYAA4APu1kqU4ppaOiMAgBMB2JQBOgAloI2uzEmJ6iVgD90kAgCThByAb1DATy1F2uwMLz5cdZy2ZJEx0p40pIBEjlMKl5GFUrXnkiEEP4+jA+lDPXc+Mz7RL0PcNaIb6ABFe2xQLO5AqPAsnI9OFpehF39VOIEdKMOxAPuhGVBmEQcBJKk7/Ulw4AXWyzAAA=) center/cover no-repeat" width="1600" height="900" src="assets/img/studio-07-1600.webp" srcset="assets/img/studio-07-800.webp 800w, assets/img/studio-07-1600.webp 1600w" sizes="(min-width: 900px) 62vw, 84vw" alt="水晶吊灯近景" loading="lazy"><figcaption><b>07</b>水晶吊灯近景</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section class="steps scene" style="--ar:16/9">
-    <div class="stage">
-      <div class="head"><p class="eyebrow">Blockout → Final · 白模到定稿</p></div>
-      <div class="frames">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoYAA4APu1qrU8ppiQiMAgBMB2JaQAARzoAHLCKuIAA/sOJf2G36FkJuFnN1pZLvWR82O1NkYMGfNQNK7EDhT/4J6H+AA==) center/cover no-repeat" width="1600" height="900" class="frame" src="assets/img/studio-step1-1600.webp" srcset="assets/img/studio-step1-800.webp 800w, assets/img/studio-step1-1600.webp 1600w" sizes="(min-width: 900px) 70vw, 92vw" alt="白模" loading="lazy">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAA0APu1Ct1apoqakGAEwHYlpAABc3WlsAPmg9toAAP3L/51g71N4X5jc2xdACXMGPUquBQphePRLszy7YfkXjSaXwOgQAAA=) center/cover no-repeat" width="1600" height="886" class="frame" src="assets/img/studio-step2-1600.webp" srcset="assets/img/studio-step2-800.webp 800w, assets/img/studio-step2-1600.webp 1600w" sizes="(min-width: 900px) 70vw, 92vw" alt="家具布局" loading="lazy">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAwCdASoYAA0APu1krU6ppaSiMAgBMB2JZwABHqirpW13HmAA/sM7g+3r+w/8RkOcVgFXB0ivHirB66LWqpyrCCn9cUKYpdVIKCHozAZj9f1byvtZ2sgDOV/VW0j+9v48DX3LBsVBaZGGeIFAAA==) center/cover no-repeat" width="1600" height="886" class="frame" src="assets/img/studio-step3-1600.webp" srcset="assets/img/studio-step3-800.webp 800w, assets/img/studio-step3-1600.webp 1600w" sizes="(min-width: 900px) 70vw, 92vw" alt="材质" loading="lazy">
-        <img style="background:#0b1018 url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZACdAYwck0Xf/c5F9PYtg1kAAOz+6ezQFX9OQdS4tJ9T748e5DxMkK+dQiCjipA/TzH3rnpGVnEi0I+7vRrgL6g3mHke5CywlBPl/T+XZnl6vUoAnDMzeQWTurCrGsbXuqHewLXcPWXLPAf3bPvduf8xqKWd8sTYWRyoRifAAA==) center/cover no-repeat" width="1600" height="900" class="frame" src="assets/img/studio-step4-1600.webp" srcset="assets/img/studio-step4-800.webp 800w, assets/img/studio-step4-1600.webp 1600w" sizes="(min-width: 900px) 70vw, 92vw" alt="定稿" loading="lazy">
-      </div>
-      <ol class="captions">
-        <li><b>01 · 10.18</b><h3>白模与比例</h3><p>先用白模把空间比例和机位定下来。</p></li>
-        <li><b>02 · 10.19</b><h3>家具布局</h3><p>按客户参考摆放桌椅、头架、展示柜和设备。</p></li>
-        <li><b>03 · 10.20</b><h3>墙地旗材质</h3><p>墙面、地砖、旗帜和家具上材质，统一色调。</p></li>
-        <li><b>04 · 10.24 · FINAL</b><h3>暖光定稿</h3><p>暖光斜射，六头陈列，桌旗前后对称；V08 到 V38 共 30 余版。</p></li>
-      </ol>
-      <div class="dots"><i></i><i></i><i></i><i></i></div>
-    </div>
-  </section>
-
-  <section class="block wrap">
-    <div class="reveal"><p class="eyebrow">Client revisions</p><h3>将客户反馈转换为对象级修改单</h3>
-      <ul>
-        <li>把尺寸、间距、支撑与陈列目标写成明确任务，辅助脚本调整指定对象</li>
-        <li>针对墙栏连接、旗帜、桌面和远景逐项修订，核对原有材质与构图</li>
-        <li>保护已确认机位；同一批视角回查，避免局部修改影响其他画面</li>
-      </ul>
-      <p class="fine">角色头模为网络资源，非本人制作；品牌标识归客户所有。</p>
-    </div>
-  </section>
-</article>
-
-<!-- 04 聚光灯精灵 -->
-
-
-<!-- 05 办公室 -->
-<article class="project" id="office">
-  <section class="opener scene has-player">
-    <div class="stage">
-<header class="project-heading"><div class="num">07</div><div class="title"><h2>NIGHT<br>OFFICE</h2><p>夜间室内办公室 · 个人项目 · 2026.10</p></div></header>
-      <div class="frame is-video">
-        <video style="background:#0b1018 url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAwCdASoYAA4APu1iqk2ppaQiMAgBMB2JaQAAetETwKyBgAD+8Fw4frMV7ZDBqWKmmz+G14uerycKrvDATkVhS0unbLxEyjHJI8+B7Q03m4UBTQtZJyAAAAA=) center/cover no-repeat" width="1920" height="1080" class="bgv" loop playsinline poster="assets/video/office-poster.webp" data-src="assets/video/office" aria-label="夜间办公室运镜动画" controls muted preload="metadata"><source src="assets/video/office-720.mp4" media="(max-width:899px)" type="video/mp4"><source src="assets/video/office-1080.mp4" type="video/mp4"></video>
-
-      </div>
-
-
-
-      <div class="info glass"><div><span>SOFTWARE</span>Blender / Cycles · Python · FFmpeg</div><div><span>DELIVERY</span>3 张 4K 静帧 · 夜景运镜 · 白模与材质分层输出</div><div><span>MY ROLE</span>参考与镜头拆解、与 Agent 配合调整场景、夜景灯光迭代，以及模型／材质／灯光分层核查。</div></div>
-    </div>
-  </section>
-<section class="project-workflow wrap" id="office-workflow"><div class="workflow-heading reveal"><p class="eyebrow">Agent-assisted production · 制作流程</p><h3>把“夜间办公室的感觉”，拆成能比较的画面层次。</h3><p>围绕桌面、屏幕、台灯和窗外楼宇组织构图。将空间、陈设、材质与光源分别作为 Agent 协作任务，在 Blender 中逐步调整；用白模、基础材质和灯光成片分开检查问题来源，再统一交付。</p></div><dl class="workflow-tools reveal"><div><dt>Agent 协作 / Blender Python</dt><dd>场景任务拆解、参数调整与批量渲染组织</dd></div><div><dt>Blender / Cycles</dt><dd>室内陈设、程序材质、夜景照明与景深</dd></div><div><dt>合成节点 / 分层输出</dt><dd>泛光控制、白模和基础材质对照</dd></div><div><dt>FFmpeg / 文件核对</dt><dd>序列编码、分辨率与帧数检查、素材打包</dd></div></dl><ol class="workflow-steps"><li class="reveal"><span>01 / 构图</span><h4>确定空间与光源关系</h4><p>先看桌椅比例、通道与相机路径，再确定台灯、屏幕和窗外环境各自承担的亮度与空间层次。</p></li><li class="reveal"><span>02 / 分层</span><h4>让 AI 修改有明确依据</h4><p>白模检查形体与摆放；基础材质版看颜色与贴图；灯光版检查反射、玻璃、景深和夜景氛围。</p></li><li class="reveal"><span>03 / 输出</span><h4>从预览到完整交付</h4><p>根据分层对照定位修改，输出夜景动画和三个 4K 机位；打包外部图像，保留工程、原始帧和核查记录。</p></li></ol></section>
-  <section class="block wrap pair">
-    <figure class="rimg reveal"><img style="background:#0b1018 url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZwAAUpO/hx7X3Ywhx0gYNcAA/vQypwZKynojQFQzNET54/psJn//Fvl96cNJFYDaP/x1S7Pw0D7+yhQ5Ra3QVI2K071Xzn31/AlasNLmLZxhQA9Y5VUDN1SdD7aXDvEo7WjnwM+lBWxTEwJgAA==) center/cover no-repeat" width="1400" height="788" src="assets/img/office-02-1400.webp" srcset="assets/img/office-02-800.webp 800w, assets/img/office-02-1400.webp 1400w" sizes="(min-width: 900px) 45vw, 92vw" alt="桌面细节" loading="lazy"></figure>
-    <figure class="rimg reveal" style="--d:.1s"><img style="background:#0b1018 url(data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APu1kqU2ppaQiMAgBMB2JZwAAQu6SiUQmCqZMcQAA/vK0NRhBsQojuZkX5TcYxY6gozLN4r1xrsbP0zelQaguA9mNlqRmaVDxCJv7Zk/bkgVmF5VYXmVVY75oFyWdROzaJ2KSV0cAAAA=) center/cover no-repeat" width="1400" height="788" src="assets/img/office-03-1400.webp" srcset="assets/img/office-03-800.webp 800w, assets/img/office-03-1400.webp 1400w" sizes="(min-width: 900px) 45vw, 92vw" alt="窗边纵深" loading="lazy"></figure>
-  </section>
-<section class="office-proof wrap"><div class="practice-heading reveal"><p class="eyebrow">Same camera · 分层核对</p><h3>同一机位，分清模型、材质和灯光。</h3><p>从已有白模、材质无光照和灯光视频取同一帧，定位修改应该发生在哪一层。</p></div><div class="office-proof-grid">
-<figure class="reveal"><img src="assets/evidence/office-clay.webp" width="960" height="540" alt="办公室同机位白模，检查形体与陈设" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAwCdASoYAA4APyV6tVGuJ6UisAgBwCSJaQAASpWt3HdN+H5pAAAA/nEisV5QNVM0TTizr1yBnDP2LT0gkVqv8AA=) center/contain no-repeat"><figcaption>01 / 白模检查</figcaption><p>观察桌椅比例、细节密度、物体接触与空间关系。</p></figure>
-<figure class="reveal"><img src="assets/evidence/office-material.webp" width="960" height="540" alt="办公室同机位基础材质，检查颜色与贴图" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA4APyV6tFGuJ6UisAgBwCSJYwDG9BuEBJJM4RsX4TseKADfW1er+YMD+L/a9i+Mjj47Kt/guVW6bkRzSdV6FAn3fASPFtnjA9wVRobBwBfuukVkFQrhK5VC1F/hhKF7CI3YAAA=) center/contain no-repeat"><figcaption>02 / 基础材质</figcaption><p>保留基础色与贴图，检查配色和图像资源；反射与玻璃受光留到灯光版判断。</p></figure>
-<figure class="reveal"><img src="assets/evidence/office-lighting.webp" width="960" height="540" alt="办公室同机位夜景灯光成片" loading="lazy" decoding="async" style="background:#0b1018 url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APyWAtlKuKCUisAgBwCSJZwAAWkdVW59xREIiAAD+6OYHMZ2yNr4WwtQKiWRlkrMTL8ywbNm2QDflaKSMOeh+RVhKaijryBzi2SeOnZYAAAA=) center/contain no-repeat"><figcaption>03 / 灯光成片</figcaption><p>核对台灯、屏幕与环境的主次关系，以及玻璃、反射、景深和夜景氛围。</p></figure></div></section>
 </article>
 
 <!-- 关于我 -->
@@ -537,63 +460,6 @@
   </div>
 </section>
 
-<!-- LightAI：沿用原站视觉，展示 Skill 与真实实践证据 -->
-<section class="lightai-skills wrap" id="skills" aria-labelledby="skills-title">
-  <div class="skill-heading reveal">
-    <p class="eyebrow">Agent Skills</p>
-    <h2 id="skills-title">Agent Skills · 让制作经验可复用</h2>
-    <p class="skill-intro">围绕三维美术制作，拆解需求、组织 Agent 协作并检查输出；把重复遇到的问题整理为指令、参考规则与交付规范。</p>
-  </div>
-  <article class="glass skill-card scene-craft-feature reveal" aria-labelledby="scene-craft-title">
-    <div><div class="skill-meta"><span>SCENE CRAFT / SKILL CATALOG</span><span>40 INDEPENDENT SKILLS</span></div>
-      <h3 id="scene-craft-title">Kenny Scene Craft</h3><p class="skill-subtitle">40 项独立场景 Skill</p>
-      <p class="skill-description">面向环境、道具、动画与资产交付，为每项任务编写独立的触发描述、制作步骤和验收要求。由 Kenny 在 Agent 辅助下整理，供 Agent 按任务读取。</p>
-      <ul class="scene-craft-counts" aria-label="技能分组"><li><b>12</b> 核心制作</li><li><b>8</b> 专项制作</li><li><b>9</b> 交付表现</li><li><b>11</b> 动态与风格</li></ul>
-      <div class="skill-v2-actions"><a class="skill-repo" href="skills/kenny-scene-craft.html">查看 40 项技能目录 <span aria-hidden="true">↗</span></a></div>
-      <p class="skill-v2-note">V0.1.0 · 项目展示，源码暂未公开</p>
-    </div>
-  </article>
-  <div class="skill-grid">
-    <article class="glass skill-card reveal">
-      <div class="skill-meta"><span>01 / ASSET PIPELINE</span><span>BLENDER</span></div>
-      <h3>Blender Asset Pipeline</h3><p class="skill-subtitle">让资产整理有范围、有规则、有交付记录。</p>
-      <p class="skill-description">为 Agent 编写资产整理 Skill，约定批量命名、材质与贴图检查、导出及回读流程。重点处理共享数据、重名冲突和异常项。</p>
-      <ul class="skill-points">
-        <li><b>修改边界</b><span>先确认对象范围；“仅检查”任务只给问题清单。</span></li>
-        <li><b>异常处理</b><span>重名先做映射；共享网格、库链接与不确定材质单独判断。</span></li>
-        <li><b>交付状态</b><span>分别记录已导出、回读结果、失败及待确认项。</span></li>
-      </ul>
-      <p class="skill-scope"><strong>已完成：</strong>V2 指令、计划检查器、调用示例与逐资产交付模板。检查器验证计划一致性，实际资产仍在使用时核验。</p>
-      <div class="skill-v2-actions"><a class="skill-repo" href="skills/blender-asset-pipeline.html">详细介绍与使用 <span aria-hidden="true">↗</span></a><button class="skill-install-copy" type="button" data-install-copy="blender-asset-pipeline">复制安装指令</button></div><p class="skill-v2-note">V2.0.0 · 复制后粘贴到 Agent 聊天框</p>
-    </article>
-    <article class="glass skill-card reveal" style="--d:.08s">
-      <div class="skill-meta"><span>02 / CAMERA LANGUAGE</span><span>50 SHOTS</span></div>
-      <h3>Camera Shot Library</h3><p class="skill-subtitle">先明确观看目的，再组织运动与检查。</p>
-      <p class="skill-description">组织 Agent 阅读、分析影视相关资料与作品，整理 50 张镜头卡、7 类用途。将构图、运动轨迹、速度变化、停顿和检查重点写成操作指引，适配 Blender 原生运镜与 Remotion 后期。</p>
-      <ul class="skill-points">
-        <li><b>先看整体</b><span>建立完整轮廓与支撑关系，再进入细节。</span></li>
-        <li><b>运动有目的</b><span>拆装解释结构，空间运镜说明连接，停顿留出阅读时间。</span></li>
-        <li><b>逐项检查</b><span>核对完整构图、穿插、遮挡、时序与画面连续性。</span></li>
-      </ul>
-      <p class="skill-scope">镜头卡已应用于 <a href="#nereid-center-reveal">NEREID 运镜拆解</a> 与 <a href="#ak50-shot-cards">AK-50 镜头展示</a>。V2 增加镜头检索、帧区间与双层对齐检查；结合主体、空间和音乐调整参数。</p>
-      <div class="skill-v2-actions"><a class="skill-repo" href="skills/camera-shot-library.html">详细介绍与使用 <span aria-hidden="true">↗</span></a><button class="skill-install-copy" type="button" data-install-copy="camera-shot-library">复制安装指令</button></div><p class="skill-v2-note">V2.0.0 · 复制后粘贴到 Agent 聊天框</p>
-    </article>
-  </div>
-
-
-
-  <article class="skill-refinement glass reveal" id="skill-refinement" aria-labelledby="refinement-title">
-    <div class="practice-heading"><p class="eyebrow">Practice → Skill Rules</p><h3 id="refinement-title">在项目中检查效果，持续完善镜头规则。</h3><p>在实际制作中检查镜头卡的应用效果，将发现的问题、修订方法和复查结果补充到检查规则中。</p></div>
-    <dl class="refinement-rows">
-      <div><dt>发现</dt><dd>提高流畅度的方案可能引入结构损伤；仅确认文件生成，不能说明画面合格。</dd></div>
-      <div><dt>规则沉淀</dt><dd>将结构可读性、运动连续性、同帧对照与交付规格拆开检查；保留“问题 → 证据位置 → 实际改动 → 复查结果”的记录方式。</dd></div>
-      <div><dt>当前状态</dt><dd>镜头库已包含检查清单与优化记录格式；NEREID 六处问题位置已完成回查。这里展示已核对的应用案例。</dd></div>
-    </dl>
-    <a class="refinement-link" href="https://github.com/KKKKKennys/camera-shot-library/blob/main/references/review.md" target="_blank" rel="noopener noreferrer">查看仓库中的镜头检查清单 ↗</a>
-  </article>
-  <p class="skill-footnote reveal">作者与维护：李铿 Kenny · 各项目的许可、指令与使用说明可在仓库查看</p>
-</section>
-
 <!-- 资料：站内项目与本版本简历，按需加载 PDF -->
 <section class="resources wrap" id="resources" aria-labelledby="resources-title">
   <div class="resource-folder">
@@ -612,7 +478,7 @@
       <p class="resource-intro">作品集与个人简历，可下载保存或打印。</p>
       <div class="resource-panel" id="resource-files" role="group" aria-label="完整项目与个人简历">
         <div class="resource-panel-inner">
-          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261130-jam-qr" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>27 页 · 获奖游戏与六项三维作品</small></span><i aria-hidden="true">↓</i></a>
+          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261203-v2" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>14 页 · 获奖游戏、AI 方向与五个三维作品</small></span><i aria-hidden="true">↓</i></a>
           <a class="resource-download" href="assets/files/likeng-lightai-resume.pdf?v=20261130-demo-qr" download="李铿_个人简历.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>个人简历</b><small>两页简历 · PDF · 可打印</small></span><i aria-hidden="true">↓</i></a>
         </div>
       </div>
@@ -644,9 +510,8 @@
 
 <script defer src="assets/scroll.js?v=20261109-kenny-native-1"></script>
 <script defer src="assets/main.js?v=20261130-images"></script>
-<script defer src="assets/navigation.js?v=20261109-kenny-native-1"></script>
+<script defer src="assets/navigation.js?v=20261203-sync"></script>
 <script defer src="assets/lightai.js?v=20261109-role18"></script>
 <script defer src="assets/skill-pages.js?v=20261107-skills-v2"></script>
-<script defer src="assets/workflow-map.js?v=20261107-role10"></script>
 </body>
 </html>

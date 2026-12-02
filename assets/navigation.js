@@ -119,7 +119,8 @@
     {id: 'resources', title: '作品资料', caption: '02 FILES'},
     {id: 'contact', title: '联系我', caption: 'LET’S TALK'},
   ].map(item => ({...item, element: item.element || document.getElementById(item.id)}))
-    .filter(item => item.element);
+    // Agent Skills 也在目录里时，只保留目录那一条，否则滚到那里会把目录全标成“已看过”
+    .filter(item => item.element && (item.project || !projects.some(project => project.element === item.element)));
   let positions = [];
   let scheduled = false;
   let previousY = window.scrollY;
