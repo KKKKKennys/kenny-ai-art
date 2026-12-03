@@ -1,6 +1,6 @@
 # 李铿 Kenny · 3D 美术与 Agent 工作流
 
-[打开作品集网站](https://kkkkkennys.github.io/kenny-ai-art/) · [作品集 PDF · 14 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-portfolio.pdf) · [个人简历 · 2 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-resume.pdf)
+[打开作品集网站](https://kkkkkennys.github.io/kenny-ai-art/) · [作品集 PDF · 15 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-portfolio.pdf) · [个人简历 · 2 页](https://kkkkkennys.github.io/kenny-ai-art/assets/files/likeng-lightai-resume.pdf)
 
 展示获奖游戏、Agent Skills、ComfyUI 前期参考和五个三维作品，顺序与作品集 PDF 一致。各项目只放成品多角度展示。
 

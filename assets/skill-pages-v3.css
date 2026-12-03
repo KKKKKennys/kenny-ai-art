@@ -1,0 +1,87 @@
+/* Copyright (c) 2026 Kenny / 李铿. SPDX-License-Identifier: MIT. */
+/* 2026-12-03 v3 主题（Skill 子页）：与主页 theme-v3.css 同一套规范，在 skill-pages.css 之后加载，只改视觉。 */
+
+@font-face { font-family: 'Inter'; src: url('fonts/inter-400-sub.woff2') format('woff2'); font-weight: 400; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Inter'; src: url('fonts/inter-500-sub.woff2') format('woff2'); font-weight: 500; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Inter'; src: url('fonts/inter-600-sub.woff2') format('woff2'); font-weight: 600 900; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/plexmono-400-sub.woff2') format('woff2'); font-weight: 400; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/plexmono-500-sub.woff2') format('woff2'); font-weight: 500 900; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+
+:root, body[data-skill] {
+  --bg: #010102; --panel: #0F1011; --p2: #141516; --p3: #191A1B;
+  --line: #23252A; --line2: #34363C;
+  --text: #F7F8F8; --muted: #8A8F98; --dim: #62666D;
+  --accent: #5E6AD2; --accent-hi: #6E79DD; --wash: rgba(94, 106, 210, .16);
+  --sans: 'Inter', 'Segoe UI', -apple-system, "PingFang SC", 'Microsoft YaHei', sans-serif;
+  --display: 'Inter', 'Segoe UI', "PingFang SC", 'Microsoft YaHei', sans-serif;
+  --mono: 'Plex Mono', ui-monospace, 'Cascadia Code', Consolas, "PingFang SC", 'Microsoft YaHei', monospace;
+}
+body { font-family: var(--sans); background: var(--bg); font-feature-settings: "cv11", "ss01"; }
+
+/* 顶栏与开头 */
+.docbar { background: rgba(1, 1, 2, .94); -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom-color: var(--line); }
+.brand { font: 600 16px var(--display); letter-spacing: .02em; }
+.hero { background: radial-gradient(ellipse 70% 60% at 85% 0%, var(--wash), transparent 60%); }
+h1 { font-family: var(--display); font-weight: 600; letter-spacing: -.035em; }
+h2 { letter-spacing: -.02em; }
+.eyebrow { font: 500 11px var(--mono); letter-spacing: .14em; color: var(--muted); }
+.eyebrow::before { content: ''; display: inline-block; width: 6px; height: 6px; margin-right: .9em; border-radius: 50%; background: var(--accent); vertical-align: .12em; }
+.status-badge { background: var(--panel); border-color: var(--line); color: var(--muted); }
+
+/* 按钮：主操作靛紫，其余是暗面板 */
+.btn { border-radius: 8px; border-color: var(--line2); background: var(--p3); color: var(--text); font-weight: 500; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { filter: none; border-color: #4A4D55; }
+.btn.primary:hover { background: var(--accent-hi); border-color: var(--accent-hi); }
+
+/* 面板 */
+.specimen { background: var(--panel); border-color: var(--line); border-radius: 12px; box-shadow: none; }
+.specimen-head { font-family: var(--mono); font-weight: 500; }
+.specimen-head i { box-shadow: 12px 0 rgba(255, 255, 255, .22), 24px 0 rgba(255, 255, 255, .1); }
+.step-visual > b, .panel .index, .timeline .dot { font-family: var(--mono); font-weight: 500; }
+.step-visual > b, .panel .index { color: var(--muted); }
+.stats b { font-family: var(--display); font-weight: 600; color: var(--text); }
+.specimen-foot { color: var(--muted); }
+.panel { background: var(--panel); border-color: var(--line); border-radius: 12px; }
+.example { background: var(--panel); border-color: var(--line); border-radius: 12px; }
+.codebox { background: #08090A; border-color: var(--line); border-radius: 10px; }
+.codebox pre { font-family: var(--mono); color: #D0D3D8; }
+.workflow-visual, .case-grid img { border-radius: 10px; outline: 1px solid var(--line); outline-offset: -1px; }
+.change-item b { color: var(--text); }
+.timeline .dot { border-color: var(--line2); color: var(--muted); }
+.notice { border-left-color: var(--accent); }
+.eyeline span { border-color: var(--line); border-radius: 99px; }
+
+/* 选项卡、搜索、筛选 */
+.tab { border-radius: 8px; border-color: var(--line); }
+.tab[aria-selected=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.searchbar input { background: var(--panel); border-color: var(--line2); border-radius: 10px; }
+.searchbar input:focus { outline: none; border-color: var(--accent); }
+.filters button { border-color: var(--line); }
+.filters button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.shot-card { background: var(--panel); border-color: var(--line); border-radius: 12px; }
+.shot-card:hover { border-color: var(--line2); background: var(--p2); }
+.shot-card small { font-family: var(--mono); color: var(--muted); }
+.shot-card code, body .catalog-list code { font-family: var(--mono); color: var(--dim); }
+body .catalog-list > li { background: var(--panel); border-color: var(--line); }
+
+/* 提示与复制 */
+.copy-toast { background: var(--p3); color: var(--text); border: 1px solid var(--line2); box-shadow: 0 12px 40px rgba(0, 0, 0, .55); }
+.copy-fallback > div { background: var(--panel); border-color: var(--line); border-radius: 12px; }
+.copy-fallback textarea { background: var(--bg); border-color: var(--line2); font-family: var(--mono); }
+.skill-install-copy { background: var(--accent); border-color: var(--accent); color: #fff; border-radius: 8px; }
+.skill-v2-tag { color: var(--muted); border-color: var(--line2); }
+.skill-v2-note { color: var(--dim); }
+footer { color: var(--dim); }
+
+/* 看大图 */
+img[data-enlarge]:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.image-viewer { color: var(--text); }
+.image-viewer, .image-viewer::backdrop { background: var(--bg); }
+.image-viewer header { background: var(--panel); border-bottom: 1px solid var(--line); }
+.image-viewer button { border: 1px solid var(--line2); background: var(--p3); border-radius: 8px; font-family: var(--mono); font-weight: 500; }

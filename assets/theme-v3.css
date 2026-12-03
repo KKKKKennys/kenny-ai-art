@@ -1,0 +1,256 @@
+/* Copyright (c) 2026 Kenny / 李铿. SPDX-License-Identifier: MIT. */
+/* 2026-12-03 v3 主题：与作品集 PDF v3 同一套规范，最后加载，只改视觉。
+   最深黑底 #010102；面板 #0F1011 / #141516 / #191A1B；1px #23252A 细线；
+   字 #F7F8F8 / #8A8F98 / #62666D；靛紫 #5E6AD2 只给聚焦和主操作；圆角 6–12px；
+   毛玻璃改成平的暗面板；英文数字用 Inter，小标签、编号、参数用 IBM Plex Mono，中文仍用系统字体。 */
+
+@font-face { font-family: 'Inter'; src: url('fonts/inter-400-sub.woff2') format('woff2'); font-weight: 400; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Inter'; src: url('fonts/inter-500-sub.woff2') format('woff2'); font-weight: 500; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Inter'; src: url('fonts/inter-600-sub.woff2') format('woff2'); font-weight: 600 900; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/plexmono-400-sub.woff2') format('woff2'); font-weight: 400; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/plexmono-500-sub.woff2') format('woff2'); font-weight: 500 900; font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00B6, U+00B8-00FF, U+2013-2014, U+2026, U+2039-203A, U+2122, U+2190-2199; }
+
+:root {
+  --bg: #010102;
+  --p1: #0F1011; --p2: #141516; --p3: #191A1B;
+  --line: #23252A; --line2: #34363C;
+  --ink: #F7F8F8; --ink2: #8A8F98; --ink3: #62666D;
+  --accent: #5E6AD2; --accent-hi: #6E79DD;
+  --cn: 'Inter', -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --display: 'Inter', -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --mono: 'Plex Mono', ui-monospace, "Cascadia Code", Consolas, "PingFang SC", "Microsoft YaHei", monospace;
+}
+html { background: var(--bg); }
+body { background: var(--bg); font-feature-settings: "cv11", "ss01"; }
+
+/* ---------- 毛玻璃 → 平的暗面板 + 细边 ---------- */
+.glass {
+  background: var(--p1); border: 1px solid var(--line); border-radius: 12px;
+  -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none;
+}
+/* 压在图片上的小标签：暗底细边胶囊 */
+.compare .lab, .faces figcaption, .rig .tag, .tag {
+  background: rgba(1, 1, 2, .74); border: 1px solid var(--line2); border-radius: 99px;
+  font-family: var(--mono); font-weight: 500; letter-spacing: .06em; color: var(--ink);
+}
+.faces figcaption { font-family: var(--cn); letter-spacing: 0; }
+
+/* ---------- 小标签：等宽 ---------- */
+.eyebrow { font: 500 11px/1.5 var(--mono); letter-spacing: .14em; color: var(--ink2); }
+.eyebrow::before {
+  content: ''; display: inline-block; width: 6px; height: 6px; margin-right: .9em; border-radius: 50%;
+  background: var(--accent); vertical-align: .12em;
+}
+.kicker { font: 500 11px/1 var(--mono); letter-spacing: .26em; color: var(--ink2); }
+.info span, .facts dt, .tile b, figcaption b, .links a span, .contact-kicker, .skill-meta,
+.fit-panel-top > span, .fit-pillar-index, .connection-notice > span, .project-count, .project-menu-heading,
+.project-menu nav a b, .rail-heading, .rail-list > a b, .document-icon, .folder-paper > span, .folder-wordmark,
+.folder-filecount, .captions b, .sequence-time b {
+  font-family: var(--mono); font-weight: 500;
+}
+.info span, .facts dt, .tile b, figcaption b, .contact-kicker, .links a span { color: var(--ink3); letter-spacing: .12em; }
+footer { font: 500 10px var(--mono); letter-spacing: .12em; color: var(--ink3); }
+footer a { font-family: var(--cn); }
+.fine, .credits, .skill-footnote, .resource-hint { color: var(--ink3); }
+
+/* ---------- 顶栏、进度、目录 ---------- */
+.nav { background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav .logo { font: 600 15px/1 var(--display); letter-spacing: .02em; }
+.nav nav a { border-radius: 8px; padding: 7px 14px; color: var(--ink); transition: border-color .15s, background .15s; }
+.nav nav a:hover { border-color: var(--line2); background: var(--p2); }
+.progress i { background: var(--accent); }
+.project-toggle { border-radius: 10px; border: 1px solid var(--line); background: var(--p1); }
+.project-toggle:hover, .project-toggle[aria-expanded="true"] { background: var(--p2); border-color: var(--line2); }
+.ring-track { stroke: rgba(255, 255, 255, .1); }
+.project-menu { border-radius: 12px; border: 1px solid var(--line); background: var(--p1); box-shadow: 0 18px 48px rgba(0, 0, 0, .6); }
+.nav .project-menu nav a { border-radius: 8px; }
+.nav .project-menu nav a:is(:hover, [aria-current]) { background: var(--p3); border-color: var(--line); }
+.project-menu nav a b, .rail-list > a b { color: #4A4D55; }
+.project-rail { background: var(--bg); border-inline-start: 1px solid var(--line); }
+.rail-list > a::before { border-color: #3A3D44; background: var(--bg); }
+.rail-list > a.is-past::before { background: var(--accent); border-color: var(--accent); }
+.rail-track { background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, .12) 0 3px, transparent 3px 7px); }
+.rail-track i { background: var(--accent); }
+.rail-heading span:first-child { color: var(--ink2); }
+.connection-notice { background: rgba(15, 16, 17, .97); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 40px rgba(0, 0, 0, .5); }
+.connection-notice > span { color: var(--ink2); }
+
+/* ---------- 开场：顶部一点很淡的靛紫微光 ---------- */
+.hero .shade {
+  background: radial-gradient(ellipse 70% 42% at 50% 0%, rgba(94, 106, 210, .2), rgba(94, 106, 210, 0) 70%),
+              linear-gradient(180deg, rgba(1, 1, 2, .35), rgba(1, 1, 2, .05) 35%, rgba(1, 1, 2, .92));
+}
+.word { font: 600 clamp(56px, 18vw, 270px)/.86 var(--display); letter-spacing: -.045em; }
+.sub { color: var(--ink2); }
+
+/* ---------- 项目标题 ---------- */
+.opener .num, #nereid-ref > .project-heading .num, #monkey > .project-heading .num {
+  font-family: var(--display); font-weight: 500; letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 1px #4A4D55;
+}
+.opener .title h2, #nereid-ref > .project-heading h2, #monkey > .project-heading h2 {
+  font-family: var(--display); font-weight: 600; letter-spacing: -.02em;
+}
+.opener .title p, #nereid-ref > .project-heading p, #monkey > .project-heading p { color: var(--ink2); }
+.opener .frame img, .opener .frame video { background: var(--bg); }
+.project .opener.has-player .frame.is-video { border-radius: 12px; background: var(--bg); outline: 1px solid var(--line); outline-offset: -1px; }
+.project .opener.has-player .info, .opener .info { border-radius: 12px; }
+
+/* ---------- 图片：圆角 + 1px 细边 ---------- */
+.track img, .nref-grid img, .jam-stills img, .faces figure, .rig, .compare, .portrait,
+.monkey-showcase img, .shot-example > img, .case-evidence img, .sequence-row img, .office-proof-grid img {
+  border-radius: 10px; outline: 1px solid var(--line); outline-offset: -1px;
+}
+.faces figure { border-radius: 8px; }
+.nref-grid img { background: var(--p1); }
+.monkey-film video, .jam-film video { border-radius: 10px; outline: 1px solid var(--line); outline-offset: -1px; }
+.rimg { border-radius: 10px; clip-path: inset(16% 0 0 0 round 10px); }
+.rimg.in { clip-path: inset(0 0 0 0 round 10px); }
+.rimg img { border-radius: 10px; }
+figcaption { color: var(--ink2); }
+.nref-head .nref-note { font-family: var(--mono); font-size: 12px; color: var(--ink3); }
+.block li::before { background: var(--ink3); }
+.compare .knob { background: var(--p1); border: 1px solid var(--line2); border-radius: 50%; font-family: var(--mono); }
+.tabs button { border-radius: 8px; color: var(--ink2); }
+.tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.monkey-method dt { color: var(--ink); }
+
+/* ---------- Game Jam：去掉森林绿和米色，改黑底；两个奖做成卡片 ---------- */
+.jam { background: var(--bg); color: var(--ink); }
+.jam-case-title span { color: var(--ink2); }
+.jam-case-title strong { font-family: var(--display); font-weight: 600; letter-spacing: -.035em; color: var(--ink); }
+.jam .jam-game-name, .jam-time, .jam-stills b { color: var(--ink); }
+.jam-intro, .jam-credit p { color: var(--ink2); }
+.jam .jam-event, .jam figcaption { color: var(--ink3); }
+.jam-film video, .jam-stills img { background: var(--p1); }
+.jam-awards { gap: 12px; counter-reset: award; }
+.jam-awards li {
+  min-width: 168px; padding: 12px 18px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--p1); color: var(--ink); font-size: 17px; font-weight: 600;
+}
+.jam-awards li::before {
+  counter-increment: award; content: "AWARD · 0" counter(award); display: block; margin-bottom: 6px;
+  font: 500 10px/1.5 var(--mono); letter-spacing: .12em; color: var(--ink3);
+}
+.jam-credit { border-top-color: var(--line); }
+
+/* ---------- Agent Skills ---------- */
+.skill-card { border-radius: 12px; }
+.skill-meta { color: var(--ink3); letter-spacing: .08em; }
+.skill-card h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.01em; }
+.skill-install-copy {
+  border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 8px;
+  font: 500 13px/1.5 var(--cn); transition: background .15s, border-color .15s;
+}
+.skill-install-copy:hover { background: var(--accent-hi); border-color: var(--accent-hi); }
+.skill-v2-note { color: var(--ink3); }
+.scene-craft-counts { color: var(--ink2); }
+.scene-craft-counts b { color: var(--ink); font-family: var(--display); font-weight: 600; }
+.refinement-rows dt { color: var(--ink); }
+.copy-toast { background: var(--p3); color: var(--ink); border: 1px solid var(--line2); box-shadow: 0 12px 40px rgba(0, 0, 0, .55); }
+.copy-fallback > div { background: var(--p1); border-color: var(--line); border-radius: 12px; }
+.copy-fallback textarea { background: var(--bg); color: var(--ink); border-color: var(--line2); font-family: var(--mono); }
+
+/* ---------- AI 资产工作流原型（workflow-map）：同 PDF 第 6 页，“我”的节点用靛紫点标出 ---------- */
+.workflow-feature { padding-top: 24px; }
+.wf-heading h2 { font-weight: 600; letter-spacing: -.02em; }
+.wf-status { color: #8B93E8; background: #1A1C2C; border-color: #3A427B; border-radius: 99px; letter-spacing: .04em; }
+.wf-canvas { border: 1px solid var(--line); border-radius: 14px; background: var(--p1); }
+.wf-toolbar { color: var(--ink3); border-bottom-color: var(--line); }
+.wf-dot { background: var(--ink3); }
+.wf-human-dot { background: var(--accent); }
+.wf-hint > span { color: var(--ink2); }
+.wf-board { background-image: radial-gradient(rgba(255, 255, 255, .05) .7px, transparent .7px); }
+.wf-node { border: 1px solid var(--line); border-radius: 12px; background: var(--p2); }
+.wf-node:hover { border-color: var(--line2); background: var(--p3); }
+.wf-node[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(94, 106, 210, .16); }
+.wf-human { background: var(--p3); border-color: var(--line2); }
+.wf-human:hover { border-color: #4A4D55; background: var(--p3); box-shadow: none; }
+.wf-human[aria-pressed=true] { border-color: var(--accent); background: var(--p3); box-shadow: 0 0 0 3px rgba(94, 106, 210, .16); }
+.wf-number, .wf-tag, .wf-detail-number { font-family: var(--mono); font-weight: 500; color: var(--ink3); }
+.wf-human .wf-number, .wf-human .wf-tag { color: var(--ink3); }
+.wf-port { border-color: #4A4D55; }
+.wf-human .wf-port { border-color: var(--accent); background: var(--accent); }
+.wf-name { font-family: var(--display); font-weight: 600; letter-spacing: -.015em; }
+.wf-role { color: var(--ink2); }
+.wf-wires { color: #4A4D55; }
+.wf-wire { stroke: #3A3D44; }
+.wf-wire-active { stroke: var(--accent); }
+.wf-return { stroke: #4A4D55; opacity: 1; }
+.wf-return-label { color: var(--ink3); background: var(--p1); }
+.wf-detail { border-top-color: var(--line); }
+.wf-detail dt { color: var(--ink3); }
+.wf-footer p > span { color: var(--ink2); }
+.wf-footer a { color: var(--accent); border-bottom-color: rgba(94, 106, 210, .45); }
+@media (max-width: 899px) {
+  .wf-canvas { border-radius: 12px; }
+  .wf-detail { background: var(--p1); }
+  .wf-detail h3 { color: var(--ink); }
+}
+
+/* ---------- 关于、能力、定位卡 ---------- */
+.portrait { border-radius: 12px; }
+.name em { font-family: var(--display); font-weight: 600; color: var(--ink3); }
+.tile { border-radius: 12px; }
+.fit-panel { border-radius: 14px; border: 1px solid var(--line); background: var(--p1); }
+.fit-panel::before { display: none; }
+.fit-intro h2 { font-weight: 600; }
+.fit-intro h2 > span { color: var(--ink2); }
+.fit-pillar { border: 1px solid var(--line); border-radius: 12px; background: var(--p2); }
+.fit-pillar-index { color: var(--ink3); }
+.fit-pillar-tail b { font-family: var(--display); font-weight: 600; }
+.fit-tools li, .fit-panel .fit-tools li { background: var(--p2); border: 1px solid var(--line); color: var(--ink2); }
+.fit-agent > span { color: var(--ink3); }
+
+/* ---------- 作品资料夹：蓝色换成中性灰面 ---------- */
+.folder-tab { border-color: var(--line2); background: linear-gradient(140deg, #26282D, #141516); }
+.folder-back { border-color: #2C2E33; background: linear-gradient(155deg, #1C1D20, #0F1011); box-shadow: 0 18px 36px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .06); }
+.folder-paper { border-color: #E2E4E7; background: linear-gradient(140deg, #F7F8F8, #D7D9DD); color: #16171A; }
+.folder-paper > span { color: #62666D; }
+.folder-paper b { font-family: var(--display); font-weight: 600; }
+.folder-paper i { background: rgba(22, 23, 26, .16); }
+.folder-front {
+  border-color: #3A3D44; background: linear-gradient(140deg, rgba(64, 67, 74, .55), rgba(25, 26, 27, .94) 45%, rgba(15, 16, 17, .98));
+  box-shadow: 0 9px 28px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+.folder-front::before { border-color: rgba(255, 255, 255, .05); }
+.folder-stamp { font-family: var(--display); font-weight: 600; color: var(--ink); }
+.folder-wordmark { color: #D0D3D8; }
+.folder-wordmark span { color: var(--ink2); }
+.folder-filecount { color: var(--ink3); }
+.resource-folder.is-open .folder-front { border-color: rgba(94, 106, 210, .7); }
+.folder-action i { border-color: var(--line2); }
+.document-icon { border-color: var(--line2); background: var(--p2); color: var(--ink2); }
+
+/* ---------- 联系 ---------- */
+.contact .shade { background: linear-gradient(90deg, rgba(1, 1, 2, .96), rgba(1, 1, 2, .64) 60%, rgba(1, 1, 2, .32)); }
+.thanks { font-family: var(--display); font-weight: 600; letter-spacing: -.04em; }
+.who em { font-family: var(--display); font-weight: 600; color: var(--ink2); }
+.qrcard img { border-radius: 8px; }
+
+/* ---------- 看大图 ---------- */
+img[data-enlarge]:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.image-viewer { color: var(--ink); }
+.image-viewer, .image-viewer::backdrop { background: var(--bg); }
+.image-viewer header { background: var(--p1); border-bottom: 1px solid var(--line); }
+.image-viewer button { border: 1px solid var(--line2); background: var(--p3); border-radius: 8px; font-family: var(--mono); font-weight: 500; }
+.image-viewer button:hover:not(:disabled) { border-color: #4A4D55; }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 1099px) {
+  .nav > nav > a { border-radius: 8px; }
+}
+@media (max-width: 899px) {
+  .nav {
+    background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero .stage { background: radial-gradient(ellipse 90% 38% at 50% 0%, rgba(94, 106, 210, .16), rgba(94, 106, 210, 0) 70%); }
+  .skill-card, .skill-refinement { background: var(--p1); }
+  .fit-panel { border-radius: 12px; }
+  .project .opener.has-player .frame.is-video { border-radius: 10px; }
+}

@@ -1,0 +1,15 @@
+Fonts in this folder
+
+inter-400-sub.woff2, inter-500-sub.woff2, inter-600-sub.woff2
+  Inter — Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+  Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org)
+
+plexmono-400-sub.woff2, plexmono-500-sub.woff2
+  IBM Plex Mono — Copyright 2017 IBM Corp. (https://github.com/IBM/plex)
+  Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org)
+
+These are Latin-only subsets converted to WOFF2 for this site; the original
+copyright and license name records are kept inside each font file.
+
+unbounded-sub.woff2
+  Unbounded — used by earlier versions of this site; licensed under the SIL Open Font License, Version 1.1.
