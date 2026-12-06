@@ -134,14 +134,16 @@ figcaption { color: var(--ink2); }
 .jam-intro, .jam-credit p { color: var(--ink2); }
 .jam .jam-event, .jam figcaption { color: var(--ink3); }
 .jam-film video, .jam-stills img { background: var(--p1); }
+/* 12-06：两张奖项卡改成和 NEREID 获奖胶囊同一套靛蓝色（#1A1C2C 底、#3A427B 边、#8B93E8 字、靛紫圆点） */
 .jam-awards { gap: 12px; counter-reset: award; }
 .jam-awards li {
-  min-width: 168px; padding: 12px 18px 14px; border: 1px solid var(--line); border-radius: 12px;
-  background: var(--p1); color: var(--ink); font-size: 17px; font-weight: 600;
+  min-width: 168px; padding: 12px 18px 14px; border: 1px solid #3A427B; border-radius: 12px;
+  background: #1A1C2C; color: #8B93E8; font-size: 18px; font-weight: 600;
 }
 .jam-awards li::before {
   counter-increment: award; content: "AWARD · 0" counter(award); display: block; margin-bottom: 6px;
-  font: 500 10px/1.5 var(--mono); letter-spacing: .12em; color: var(--ink3);
+  font: 500 10px/1.5 var(--mono); letter-spacing: .12em; color: #6E79DD;
+  padding-left: 14px; background: radial-gradient(circle, var(--accent) 3px, transparent 3.5px) 0 50% / 6px 6px no-repeat;
 }
 .jam-credit { border-top-color: var(--line); }
 
