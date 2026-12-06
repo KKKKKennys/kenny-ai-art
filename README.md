@@ -11,7 +11,7 @@
 | 春与秋其代序 | OriginCG Godot Game Jam 团队 5 小时开发，获最佳创意奖、Hyper3D优秀奖 |
 | Agent Skills | 两个已公开的 Skill（镜头库、Blender 资产整理）与 40 项场景 Skill 目录 |
 | NEREID 前期参考 | 本地 ComfyUI 文生图参考；NEREID 实际用的参考图（GPT Image）与 Blender 成品对照 |
-| NEREID 深海科研站 | 外景与室内，9 个 4K 机位与展示短片 |
+| NEREID 深海科研站 | 获第一届 T-Rex 杯校园游戏创新大赛 · 智绘创新奖 · 第 1 名（96 分）；外景与室内，9 个 4K 机位与展示短片 |
 | AK-50 硬表面武器 | 拆装动画、多角度细节与 PBR 材质 |
 | 猴头｜纯手工雕刻 | 本人手工雕刻；成品图、无毛发正视白模与表情动画 |
 | 聚光灯精灵 | 原创 IP，机械绑定、8 种表情与动画 |

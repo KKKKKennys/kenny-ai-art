@@ -8,7 +8,7 @@ const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'qa-artifacts');
 fs.mkdirSync(output, { recursive: true });
-const expectedResume = '5065880c9ab6cf06b10dd032cc35a1c4dbc846918523bd4e933eb7b33b1956d7';
+const expectedResume = '3f4aa9e814a717e032f2b3d014da356db4a36a946535004b71b9a89a78a2acbb';
 const server = http.createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
   let file = path.resolve(root, '.' + pathname);

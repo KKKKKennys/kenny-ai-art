@@ -96,6 +96,13 @@ footer a { font-family: var(--cn); }
   font-family: var(--display); font-weight: 600; letter-spacing: -.02em;
 }
 .opener .title p, #nereid-ref > .project-heading p, #monkey > .project-heading p { color: var(--ink2); }
+/* 12-06：NEREID 标题下的获奖胶囊（同 PDF 第 8 页标题旁的靛紫胶囊） */
+.project .opener .title .project-award {
+  display: inline-flex; align-items: center; gap: 8px; margin: 12px 0 0; padding: 5px 12px 5px 10px;
+  font: 500 13px/1.4 var(--cn); letter-spacing: .02em; color: #8B93E8;
+  background: #1A1C2C; border: 1px solid #3A427B; border-radius: 99px;
+}
+.project .opener .title .project-award::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex: none; }
 .opener .frame img, .opener .frame video { background: var(--bg); }
 .project .opener.has-player .frame.is-video { border-radius: 12px; background: var(--bg); outline: 1px solid var(--line); outline-offset: -1px; }
 .project .opener.has-player .info, .opener .info { border-radius: 12px; }
