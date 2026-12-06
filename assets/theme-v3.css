@@ -201,6 +201,66 @@ figcaption { color: var(--ink2); }
   .wf-detail h3 { color: var(--ink); }
 }
 
+/* ---------- 12-06 学长第二轮意见：岗位、Skill 数据、工作流生产阶段（同 PDF 第 4–6 页） ---------- */
+.jam-credit .jam-role { color: var(--ink); font-size: 19px; font-weight: 600; margin-bottom: 6px; }
+.jam-role-tag { display: inline-block; min-width: 3.2em; margin-right: 10px; font: 500 13px/1 var(--mono); color: #8B93E8; }
+
+.skill-facts { margin: 4px 0 18px; }
+.skill-facts > div { display: grid; grid-template-columns: 6.2em 1fr; gap: 12px; padding: 9px 0; }
+.skill-facts dt { color: #8B93E8; font-size: 13px; font-weight: 600; }
+.skill-facts dd { color: var(--ink); font-size: 14px; line-height: 1.7; margin: 0; }
+.skill-rules { list-style: none; padding: 14px 16px; margin: 4px 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--p1); }
+.skill-rules li { display: grid; grid-template-columns: 3.6em 1fr auto; align-items: baseline; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.skill-rules li:nth-child(-n+2) { border-top: 0; }
+.skill-rules b { color: var(--ink); font-weight: 600; }
+.skill-rules code { font: 400 12px var(--mono); color: var(--ink2); }
+.skill-rules span { color: #8B93E8; font-family: var(--display); font-weight: 500; }
+
+/* 阶段框：和 .wf-board 同样 5 列、同样列距，所以和节点的列对齐 */
+.wf-stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 24px; }
+.wf-stages-top { margin-bottom: 12px; }
+.wf-stages-bottom { margin-top: 12px; }
+.wf-stage { grid-column: var(--s) / var(--e); position: relative; font: 600 12.5px/1.4 var(--cn); color: var(--ink2); letter-spacing: .02em; }
+.wf-stages-top .wf-stage { padding: 0 2px 12px; }
+.wf-stages-bottom .wf-stage { padding: 12px 2px 0; }
+.wf-stage::after { content: ""; position: absolute; left: 2px; right: 2px; height: 6px; border: 1.2px solid #4A4D55; }
+.wf-stages-top .wf-stage::after { bottom: 0; border-bottom: 0; }
+.wf-stages-bottom .wf-stage::after { top: 0; border-top: 0; }
+.wf-stage.wf-gate { color: #8B93E8; }
+.wf-stage.wf-gate::after { border-color: var(--accent); }
+.wf-stage.wf-gate::before, .wf-spec .wf-gate h3::before {
+  content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 9px 1px 2px; background: var(--accent); transform: rotate(45deg);
+}
+.wf-spec { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--p1); }
+.wf-spec > div { padding: 16px 18px 18px; }
+.wf-spec > div + div { border-left: 1px solid var(--line); }
+.wf-spec h3 { font: 600 14px/1.4 var(--cn); color: var(--ink); margin: 0 0 10px; }
+.wf-spec .wf-gate h3 { color: #8B93E8; }
+.wf-spec dl > div { display: grid; grid-template-columns: 2.6em 1fr; gap: 6px; margin-top: 6px; }
+.wf-spec dt { color: var(--ink3); font-size: 12px; }
+.wf-spec dd { margin: 0; font-size: 13px; line-height: 1.6; color: var(--ink2); }
+.wf-spec dl > div:first-child dd { color: var(--ink); }
+.wf-states { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; }
+.wf-states-label { color: var(--ink2); font-size: 13px; font-weight: 600; }
+.wf-states ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; padding: 0; margin: 0; }
+.wf-states li, .wf-state-retry { padding: 3px 11px; border: 1px solid var(--line2); border-radius: 99px; background: var(--p3); color: var(--ink2); font-size: 12.5px; }
+.wf-states li + li { margin-left: 22px; position: relative; }
+.wf-states li + li::before { content: ""; position: absolute; left: -17px; top: 50%; width: 12px; border-top: 1.2px solid #4A4D55; }
+.wf-states li.wf-gate { color: #8B93E8; background: #1A1C2C; border-color: #3A427B; }
+.wf-state-retry { margin-left: auto; }
+.wf-stats { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 44px; padding: 0; margin: 20px 0 0; color: var(--ink2); font-size: 14px; }
+.wf-stats b { font: 600 30px/1 var(--display); letter-spacing: -.02em; color: var(--ink); margin-right: 8px; vertical-align: -3px; }
+@media (min-width: 900px) and (max-width: 1200px) { .wf-stages { column-gap: 16px; } }
+@media (max-width: 899px) {
+  .wf-stages { display: none; }
+  .wf-spec { grid-template-columns: 1fr; }
+  .wf-spec > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .wf-state-retry { margin-left: 0; }
+  .skill-rules { grid-template-columns: 1fr; }
+  .skill-rules li:nth-child(2) { border-top: 1px solid var(--line); }
+}
+
 /* ---------- 关于、能力、定位卡 ---------- */
 .portrait { border-radius: 12px; }
 .name em { font-family: var(--display); font-weight: 600; color: var(--ink3); }

@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="assets/nereid-ref.css?v=20261203">
 <meta name="author" content="Kenny / 李铿">
 <link rel="stylesheet" href="assets/image-viewer.css?v=1">
-<link rel="stylesheet" href="assets/theme-v3.css?v=20261206b">
+<link rel="stylesheet" href="assets/theme-v3.css?v=20261206c">
 <script defer src="assets/image-viewer.js?v=1"></script>
 </head>
 <body>
@@ -121,9 +121,10 @@
       </div>
     </section>
     <section class="jam-credit" aria-labelledby="jam-credit-title">
-      <h3 id="jam-credit-title">我的分工</h3>
-      <div><p>对接组员用 Rodin 制作的角色与场景模型，运用个人的 Claude Code 与 Codex Agent 工作流，在 Godot 中实现换季玩法、整合关卡并试玩调试。</p>
-      <p>我用草色与落叶区分春秋，把石径停在河岸和断崖前，让玩家观察路在哪里中断，再决定向哪里放箭。</p></div>
+      <h3 id="jam-credit-title">我的岗位</h3>
+      <div><p class="jam-role">技术美术（TA）兼玩法程序</p>
+      <p><b class="jam-role-tag">TA</b>对接组员用 Rodin 制作的角色与场景模型并导入 Godot；用草色与落叶区分春秋，把石径停在河岸和断崖前，让玩家观察路在哪里中断，再决定向哪里放箭。</p>
+      <p><b class="jam-role-tag">程序</b>运用个人的 Claude Code 与 Codex Agent 工作流，在 Godot 中实现放箭换季玩法，整合三个关卡并试玩调试。</p></div>
     </section>
   </div>
 </article>
@@ -133,7 +134,7 @@
   <div class="skill-heading reveal">
     <p class="eyebrow">Agent Skills</p>
     <h2 id="skills-title">Agent Skills · 让制作经验可复用</h2>
-    <p class="skill-intro">围绕三维美术制作，拆解需求、组织 Agent 协作并检查输出；把重复遇到的问题整理为指令、参考规则与交付规范。</p>
+    <p class="skill-intro">把做作品时反复遇到的问题，写成 Agent 能照着执行的规范步骤：先讲清解决什么问题，再给出做法、编号规则与检查方法。</p>
   </div>
   <article class="glass skill-card scene-craft-feature reveal" aria-labelledby="scene-craft-title">
     <div><div class="skill-meta"><span>SCENE CRAFT / SKILL CATALOG</span><span>40 INDEPENDENT SKILLS</span></div>
@@ -148,11 +149,15 @@
     <article class="glass skill-card reveal">
       <div class="skill-meta"><span>01 / ASSET PIPELINE</span><span>BLENDER</span></div>
       <h3>Blender Asset Pipeline</h3><p class="skill-subtitle">让资产整理有范围、有规则、有交付记录。</p>
-      <p class="skill-description">为 Agent 编写资产整理 Skill，约定批量命名、材质与贴图检查、导出及回读流程。重点处理共享数据、重名冲突和异常项。</p>
-      <ul class="skill-points">
-        <li><b>修改边界</b><span>先确认对象范围；“仅检查”任务只给问题清单。</span></li>
-        <li><b>异常处理</b><span>重名先做映射；共享网格、库链接与不确定材质单独判断。</span></li>
-        <li><b>交付状态</b><span>分别记录已导出、回读结果、失败及待确认项。</span></li>
+      <dl class="skill-facts">
+        <div><dt>解决的问题</dt><dd>批量改名和导出时易出现重名覆盖、丢贴图、漏导骨骼，造成返工。</dd></div>
+        <div><dt>做法</dt><dd>先检查、出修改计划，确认后才改名和导出，最后回读核对。</dd></div>
+        <div><dt>规范与数据</dt><dd>16 条带编号的检查规则 · 计划检查器 12 项测试 · 版本 V2.0.0</dd></div>
+      </dl>
+      <ul class="skill-rules" aria-label="检查规则（references/rules.md）">
+        <li><b>命名</b><code>NAME-01–04</code><span>4 条</span></li><li><b>材质</b><code>MAT-01–03</code><span>3 条</span></li>
+        <li><b>贴图</b><code>TEX-01–03</code><span>3 条</span></li><li><b>色彩</b><code>COLOR-01</code><span>1 条</span></li>
+        <li><b>导出</b><code>EXP-01–05</code><span>5 条</span></li><li><b>检查器</b><code>check_plan.py</code><span>12 项测试</span></li>
       </ul>
       <p class="skill-scope"><strong>已完成：</strong>V2 指令、计划检查器、调用示例与逐资产交付模板。检查器验证计划一致性，实际资产仍在使用时核验。</p>
       <div class="skill-v2-actions"><a class="skill-repo" href="skills/blender-asset-pipeline.html">详细介绍与使用 <span aria-hidden="true">↗</span></a><button class="skill-install-copy" type="button" data-install-copy="blender-asset-pipeline">复制安装指令</button></div><p class="skill-v2-note">V2.0.0 · 复制后粘贴到 Agent 聊天框</p>
@@ -160,7 +165,11 @@
     <article class="glass skill-card reveal" style="--d:.08s">
       <div class="skill-meta"><span>02 / CAMERA LANGUAGE</span><span>50 SHOTS</span></div>
       <h3>Camera Shot Library</h3><p class="skill-subtitle">先明确观看目的，再组织运动与检查。</p>
-      <p class="skill-description">组织 Agent 阅读、分析影视相关资料与作品，整理 50 张镜头卡、7 类用途。将构图、运动轨迹、速度变化、停顿和检查重点写成操作指引，适配 Blender 原生运镜与 Remotion 后期。</p>
+      <dl class="skill-facts">
+        <div><dt>解决的问题</dt><dd>做展示动画时选镜头没有依据，Agent 容易随意运镜，画面讲不清重点。</dd></div>
+        <div><dt>做法</dt><dd>先定这一镜要让观众看懂什么，再从镜头卡里选，在 Blender 或 Remotion 里实现。</dd></div>
+        <div><dt>规范与数据</dt><dd>50 张镜头卡 · 7 个分类 · 用于 NEREID、AK-50 两个作品的展示镜头</dd></div>
+      </dl>
       <ul class="skill-points">
         <li><b>先看整体</b><span>建立完整轮廓与支撑关系，再进入细节。</span></li>
         <li><b>运动有目的</b><span>拆装解释结构，空间运镜说明连接，停顿留出阅读时间。</span></li>
@@ -187,10 +196,12 @@
 
 <!-- AI 资产工作流原型（同 PDF 第 6 页；12-03 用户要求加回，内容与 12-03 同步前的网站原段一致） -->
 <section class="workflow-feature wrap" id="ai-workflow" aria-labelledby="ai-workflow-title">
-  <div class="wf-heading"><div><p class="eyebrow">Human-led · Agent Workflow</p><h2 id="ai-workflow-title">我定方向，Agent 协作制作。</h2></div><span class="wf-status">程序已实现 · 局部验证</span></div>
-  <p class="wf-intro">我与 Claude Code 沟通，由它统筹 Codex 和各制作工具。先批量生成设计图，经我确认，再进入 Blender 三维制作。</p>
+  <div class="wf-heading"><div><p class="eyebrow">Human-led · Agent Workflow</p><h2 id="ai-workflow-title">我定方向，Agent 协作制作。</h2></div><span class="wf-status">原型 v0.1</span></div>
+  <p class="wf-intro">我与 Claude Code 沟通，由它统筹 Codex 和各制作工具。人工把关贯穿需求、评审与验收：没批准的图进不了建模，换图后批准自动作废，每一步都有记录。</p>
   <div class="wf-canvas">
     <div class="wf-toolbar"><span><i class="wf-dot wf-human-dot"></i>我的判断 <i class="wf-dot wf-agent-dot"></i>Agent 与工具</span><span class="wf-hint">点击节点，查看分工 <span aria-hidden="true">↙</span></span></div>
+    <!-- 12-06 学长第二轮意见：在原 10 节点图上下各加一条“生产阶段”框（和节点同列对齐）；人工把关阶段加菱形。手机竖排时隐藏，靠下面的阶段规格表 -->
+    <div class="wf-stages wf-stages-top" aria-hidden="true"><span class="wf-stage" style="--s:1;--e:2">01 需求</span><span class="wf-stage" style="--s:2;--e:5">02 概念候选</span><span class="wf-stage wf-gate" style="--s:5;--e:6">03 评审</span></div>
     <div class="wf-board" role="group" aria-label="从我的需求到三维交付的十个流程节点">
       <svg class="wf-wires" aria-hidden="true" focusable="false"><defs><marker id="wf-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="currentColor" stroke-width="1.1"/></marker></defs><g class="wf-paths"></g></svg>
       <button type="button" class="wf-node wf-human" id="wf-brief" data-wf-index="0" aria-pressed="true" aria-controls="wf-detail" style="--wf-col:1;--wf-row:1"><span class="wf-node-top"><span class="wf-number">01</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">我</span><span class="wf-role">提出需求与创作方向</span><span class="wf-tag">CREATIVE DIRECTION</span></button>
@@ -205,12 +216,23 @@
       <button type="button" class="wf-node wf-human" id="wf-review" data-wf-index="9" aria-pressed="false" aria-controls="wf-detail" style="--wf-col:1;--wf-row:2"><span class="wf-node-top"><span class="wf-number">10</span><span class="wf-port" aria-hidden="true"></span></span><span class="wf-name">我</span><span class="wf-role">查看成果 · 确认交付</span><span class="wf-tag">FINAL REVIEW</span></button>
       <span class="wf-return-label" aria-hidden="true">未确认 · 调整后重提</span>
     </div>
+    <div class="wf-stages wf-stages-bottom" aria-hidden="true"><span class="wf-stage wf-gate" style="--s:1;--e:2">05 验收</span><span class="wf-stage" style="--s:2;--e:6">04 三维制作</span></div>
     <div class="wf-detail" id="wf-detail" role="region" aria-live="polite" aria-labelledby="wf-detail-title">
       <div class="wf-detail-heading"><span class="wf-detail-number">01 / 10</span><h3 id="wf-detail-title">我 · 提出需求与创作方向</h3></div>
       <dl><div><dt>输入</dt><dd>项目目标、使用场景与参考风格。</dd></div><div><dt>处理</dt><dd>决定做什么、服务什么画面，明确资产清单、视觉方向和交付要求。</dd></div><div><dt>输出</dt><dd>一份明确的创作需求，交给 Claude Code。</dd></div></dl>
     </div>
   </div>
-  <div class="wf-footer"><p><span>验证进展</span> 已实现候选登记、审批、状态管理与任务调度程序。原生生图与 3 张概念图登记已有实测记录。Claude Code 主导的完整链路、指定生图后端及 Blender 三维串联待验证。</p><a href="https://github.com/KKKKKennys/ai-asset-workflow" target="_blank" rel="noopener noreferrer">查看工作流项目 <span aria-hidden="true">↗</span></a></div>
+  <!-- 每个阶段的产出与检查标准、状态流转（workflow/core.py 的 9 个状态）、仓库里数得清的数字；同 PDF 第 6 页 -->
+  <div class="wf-spec" role="list" aria-label="各阶段的产出与检查标准">
+    <div role="listitem"><h3>01 需求</h3><dl><div><dt>产出</dt><dd>需求文件：资产清单与风格</dd></div><div><dt>检查</dt><dd>由我确认方向</dd></div></dl></div>
+    <div role="listitem"><h3>02 概念候选</h3><dl><div><dt>产出</dt><dd>候选图、提示词与图片哈希</dd></div><div><dt>检查</dt><dd>图片能正常解码并登记</dd></div></dl></div>
+    <div role="listitem" class="wf-gate"><h3>03 评审</h3><dl><div><dt>产出</dt><dd>批准记录（保留我的原话）</dd></div><div><dt>检查</dt><dd>逐张批准；选主题不算批准，换图要重新批准</dd></div></dl></div>
+    <div role="listitem"><h3>04 三维制作</h3><dl><div><dt>产出</dt><dd>Blender 工程与导出文件</dd></div><div><dt>检查</dt><dd>按 16 条规则查命名、材质、贴图、导出</dd></div></dl></div>
+    <div role="listitem" class="wf-gate"><h3>05 验收</h3><dl><div><dt>产出</dt><dd>交付记录</dd></div><div><dt>检查</dt><dd>文件、结构、画面分别核对，我确认后才算完成</dd></div></dl></div>
+  </div>
+  <div class="wf-states"><span class="wf-states-label">状态流转</span><ol aria-label="程序中的状态"><li>待出图</li><li>出图中</li><li>待评审</li><li class="wf-gate">已批准</li><li>制作中</li><li>模型待检查</li><li>交付待检查</li><li class="wf-gate">已验收</li></ol><span class="wf-state-retry">异常 → 排查后重试</span></div>
+  <ul class="wf-stats" aria-label="仓库里的数字"><li><b>9</b>个状态</li><li><b>3</b>个人工把关节点</li><li><b>16</b>条资产检查规则</li><li><b>53</b>项自动测试（51 通过）</li></ul>
+  <div class="wf-footer"><p><span>验证进展</span> 已跑通：需求 → 批量出候选图 → 登记评审；三维制作阶段为原型，尚未完整串联。</p><a href="https://github.com/KKKKKennys/ai-asset-workflow" target="_blank" rel="noopener noreferrer">查看工作流项目 <span aria-hidden="true">↗</span></a></div>
   <script type="application/json" id="wf-node-data">[{"id": "brief", "name": "我", "role": "提出需求与创作方向", "tag": "CREATIVE DIRECTION", "kind": "human", "input": "项目目标、使用场景与参考风格。", "process": "决定做什么、服务什么画面，明确资产清单、视觉方向和交付要求。", "output": "一份明确的创作需求，交给 Claude Code。"}, {"id": "plan", "name": "Claude Code", "role": "主脑 · 拆解与统筹", "tag": "ORCHESTRATOR", "kind": "agent", "input": "我的需求、参考资料与资产清单。", "process": "统一风格约束，将任务拆成可执行批次，为 Codex CLI 准备提示词、输出位置与检查要求。", "output": "生图任务包与执行顺序。"}, {"id": "generate", "name": "Codex CLI", "role": "编辑 ComfyUI 批量生图工作流，或调用 GPT Image", "tag": "GPT-6 ASTRA", "kind": "agent", "input": "Claude Code 下发的生图任务包。", "process": "按任务配置 ComfyUI 的批量生图工作流，或调用 GPT Image；整理提示词、参数与生成结果。", "output": "候选图片与执行回执，返回 Claude Code 汇总。"}, {"id": "images", "name": "ComfyUI / GPT Image", "role": "按设定批量生成候选图片", "tag": "IMAGE GENERATION", "kind": "tool", "input": "风格约束、道具描述与所需视图。", "process": "按配置的工作流或调用参数批量出图，保持同组图片的风格、配色和材质方向。", "output": "同一风格的场景或道具设计图，供我审核。"}, {"id": "approval", "name": "我", "role": "审核图片 · 确认风格", "tag": "HUMAN APPROVAL", "kind": "human", "input": "Claude Code 汇总的候选图与生成记录。", "process": "检查风格统一性、结构可读性和制作可行性。不满意时把修改意见交给 Claude Code，重新安排生图；确认后进入三维制作。", "output": "选定图片、修改意见与明确确认记录。"}, {"id": "dispatch", "name": "Claude Code", "role": "接收确认 · 派发三维任务", "tag": "ORCHESTRATOR", "kind": "agent", "input": "我确认的设计图与具体要求。", "process": "固定本次使用的参考版本，将形体、分件、材质、场景组织和交付要求整理成建模任务包。", "output": "三维制作任务，交由 Codex CLI 执行。"}, {"id": "model", "name": "Codex CLI", "role": "执行三维制作任务", "tag": "GPT-6 ASTRA", "kind": "agent", "input": "Claude Code 派发的建模任务与参考图。", "process": "拆解 Blender 操作步骤，通过 MCP 调用工具；根据回传的场景信息和预览定位问题并调整。", "output": "场景操作、阶段预览和执行记录。"}, {"id": "mcp", "name": "MCP 连接", "role": "把任务传给 Blender", "tag": "TOOL CONNECTION", "kind": "tool", "input": "Codex 发出的工具调用。", "process": "连接 Agent 与 Blender，传递建模或脚本指令，并将软件执行结果回传给 Codex。", "output": "可回查的操作结果、场景状态与预览。"}, {"id": "blender", "name": "Blender", "role": "建模 · 材质 · 输出", "tag": "3D PRODUCTION", "kind": "tool", "input": "已确认的参考图及制作指令。", "process": "按参考制作形体与结构，配置材质，检查比例和连接关系；保留可编辑工程，再输出所需文件。", "output": "模型、预览图、可编辑工程与导出文件。"}, {"id": "review", "name": "我", "role": "查看成果 · 确认交付", "tag": "FINAL REVIEW", "kind": "human", "input": "经 Codex 回报、由 Claude Code 汇总的模型预览与交付清单。", "process": "对照需求检查效果与完整性，提出修改意见；由 Claude Code 继续调度修订，直到满足本次交付要求。", "output": "确认后的三维资产，连同过程记录归档。"}]</script>
 </section>
 
@@ -509,8 +531,8 @@
       <p class="resource-intro">作品集与个人简历，可下载保存或打印。</p>
       <div class="resource-panel" id="resource-files" role="group" aria-label="完整项目与个人简历">
         <div class="resource-panel-inner">
-          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261206-trex" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>15 页 · 获奖游戏、AI 方向与五个三维作品</small></span><i aria-hidden="true">↓</i></a>
-          <a class="resource-download" href="assets/files/likeng-lightai-resume.pdf?v=20261206-trex" download="李铿_个人简历.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>个人简历</b><small>两页简历 · PDF · 可打印</small></span><i aria-hidden="true">↓</i></a>
+          <a class="resource-download" href="assets/files/likeng-lightai-portfolio.pdf?v=20261206-r2" download="深职大李铿技术美术作品集.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>作品集 PDF</b><small>15 页 · 获奖游戏、AI 方向与五个三维作品</small></span><i aria-hidden="true">↓</i></a>
+          <a class="resource-download" href="assets/files/likeng-lightai-resume.pdf?v=20261206-r2" download="李铿_个人简历.pdf"><span class="document-icon" aria-hidden="true">PDF</span><span><b>个人简历</b><small>两页简历 · PDF · 可打印</small></span><i aria-hidden="true">↓</i></a>
         </div>
       </div>
       <p class="resource-hint">作品可在本站浏览，PDF 便于保存、打印与转阅。</p>
