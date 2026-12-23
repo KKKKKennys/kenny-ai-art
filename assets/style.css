@@ -419,7 +419,17 @@ html:not(.js) .opener .info { opacity: 1; transform: none; clip-path: none; }
   .word span { transform: none; }
 }
 
-/* NEREID V56: preserve the film composition and offer the original 1080p file. */
+/* NEREID: preserve the film composition and offer the original 1080p file. */
 #nereid .opener .frame video { object-fit: contain; transform: none; }
 .vctl .film-link { display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 99px; font-size: 13px; }
 @media (max-width: 899px) { .vctl .film-link { padding: 7px 14px; font-size: 12px; } }
+
+
+/* Keep the observation mast in the 4:3 reference card. */
+#nereid-ref img[src*="nref-final-07-"] { object-position: center top; }
+
+/* Preserve every NEREID frame at its native aspect ratio. */
+@media (min-width: 900px) {
+  #nereid .track figure { width: calc(min(41vw, 640px, var(--vh) * .58) * var(--ratio)); }
+  #nereid .track img { aspect-ratio: auto; object-fit: contain; }
+}
